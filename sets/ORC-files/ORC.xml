@@ -5,7 +5,7 @@
 			<name>ORC</name>
 			<longname>An Oddness in the River Cities</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-10-26</releasedate>
+			<releasedate>2026-12-01</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -200,7 +200,7 @@ When Hound of the Bureau enters, investigate. (Create a Clue token. It&apos;s an
 		</card>
 		<card>
 			<name>Asset Protection Manager</name>
-			<text>Betrayal {3}{W} (You may cast this spell for {3}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {3}{W} (You may cast this spell for {3}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When Asset Protection Manager enters, exile target nonland permanent an opponent controls until Asset Protection Manager leaves the battlefield.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/11.png" num="3">ORC</set>
 			<prop>
@@ -377,7 +377,7 @@ Flashback {4}{U} (You may cast this card from your graveyard for its flashback c
 		</card>
 		<card>
 			<name>Sleuth of the Deep Hours</name>
-			<text>Betrayal {1}{U} (You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{U} (You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Sleuth of the Deep Hours deals combat damage to a player or noncreature permanent, draw a card.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/21.png" num="83">ORC</set>
 			<prop>
@@ -413,7 +413,7 @@ Whenever Squeak-ret Operative deals combat damage to a player or noncreature per
 		</card>
 		<card>
 			<name>Brute of the Velvet Rope</name>
-			<text>Betrayal {3}{U} (You may cast this spell for {3}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {3}{U} (You may cast this spell for {3}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When Brute of the Velvet Rope enters, return target creature to its owner&apos;s hand. If Brute of the Velvet Rope betrayed a creature, instead you may have that creature&apos;s owner puts it on the top or bottom of their library.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/23.png" num="49">ORC</set>
 			<prop>
@@ -655,7 +655,7 @@ Woman with a Past enters with a 2/2 white Soldier creature counter on it. (The c
 		</card>
 		<card>
 			<name>Lorre Bagman</name>
-			<text>Betrayal {1}{B} (You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{B} (You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Lorre Bagman deals combat damage to a player or noncreature permanent, create a tapped Treasure token.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/37.png" num="106">ORC</set>
 			<prop>
@@ -691,7 +691,7 @@ Unweaving Raven gets +1/+0 and has menace as long as you&apos;ve cast a noncreat
 		</card>
 		<card>
 			<name>Whisperer to the Chthonic</name>
-			<text>Betrayal {3}{B} (You may cast this spell for {3}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {3}{B} (You may cast this spell for {3}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Whisperer to the Chthonic deals combat damage to a player or noncreature permanent, you may return target creature card from your graveyard to your hand.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/39.png" num="135">ORC</set>
 			<prop>
@@ -887,7 +887,7 @@ Whenever Pawn of Plenty deals combat damage to a player or noncreature permanent
 		</card>
 		<card>
 			<name>Precinct Director</name>
-			<text>Betrayal {R} (You may cast this spell for {R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {R} (You may cast this spell for {R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When Precinct Director enters, target creature gets +1/+0 and gains first strike until end of turn.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/50.png" num="163">ORC</set>
 			<prop>
@@ -977,7 +977,7 @@ Mountaincycling {2} ({2}, Discard this card: Search your library for a Mountain 
 		</card>
 		<card>
 			<name>Chum Collector</name>
-			<text>Betrayal {4}{R} (You may cast this spell for {4}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {4}{R} (You may cast this spell for {4}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Trample
 When Chum Collector enters, you may have it deal 3 damage to any target.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/55.png" num="143">ORC</set>
@@ -1136,7 +1136,7 @@ As long as there are four or more card types among cards in your graveyard, Dust
 		</card>
 		<card>
 			<name>Furline Smuggler</name>
-			<text>Betrayal {G} (You may cast this spell for {G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {G} (You may cast this spell for {G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When Furline Smuggler enters, target creature gains trample until end of turn.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/64.png" num="200">ORC</set>
 			<prop>
@@ -1226,7 +1226,7 @@ When Red-Lipped Dame enters, you gain 2 life.</text>
 		</card>
 		<card>
 			<name>Catscratch Bouncer</name>
-			<text>Betrayal {3}{G} (You may cast this spell for {3}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {3}{G} (You may cast this spell for {3}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Catscratch Bouncer deals combat damage to a player or noncreature permanent, create a 1/1 red Rogue creature token.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/ORC-files/img/69.png" num="184">ORC</set>
 			<prop>
@@ -1664,7 +1664,7 @@ Whenever a creature token you control dies, put a loyalty counter on an Aryeh pl
 		</card>
 		<card>
 			<name>Herald of Unity</name>
-			<text>Betrayal {4}{W} (You may cast this spell for {4}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {4}{W} (You may cast this spell for {4}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Flying
 When Herald of Unity enters, if you cast it, return target permanent card with mana value 3 or less from your graveyard to the battlefield.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/95.png" num="25">ORC</set>
@@ -1914,7 +1914,7 @@ Whenever you draw your second card each turn, choose one —
 		</card>
 		<card>
 			<name>Hardline Enforcer</name>
-			<text>Betrayal {1}{U} (You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{U} (You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When Hardline Enforcer enters, target creature phases out. (Treat it and anything attached to it as though they don&apos;t exist until its controller&apos;s next turn.)</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/109.png" num="62">ORC</set>
 			<prop>
@@ -2160,7 +2160,7 @@ Lurking Abominations gets +1/+1 for each Swamp you control.</text>
 		</card>
 		<card>
 			<name>Threadcloaked Operative</name>
-			<text>Betrayal {1}{B} (You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{B} (You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Menace
 Whenever Threadcloaked Operative deals combat damage to a player or noncreature permanent, each opponent discards a card.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/123.png" num="130">ORC</set>
@@ -2179,7 +2179,7 @@ Whenever Threadcloaked Operative deals combat damage to a player or noncreature 
 		</card>
 		<card>
 			<name>Smooth-Tongued Extractor</name>
-			<text>Betrayal {1}{B}{B} (You may cast this spell for {1}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{B}{B} (You may cast this spell for {1}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Smooth-Tongued Extractor deals combat damage to a player or noncreature permanent, mill three cards, then return a card milled this way to your hand.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/124.png" num="123">ORC</set>
 			<prop>
@@ -2477,7 +2477,7 @@ Clues you control have &quot;Sacrifice this artifact: Exile the top card of your
 		</card>
 		<card>
 			<name>Officer of Shared Skin</name>
-			<text>Betrayal {1}{R}{R} (You may cast this spell for {1}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{R}{R} (You may cast this spell for {1}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Menace
 Whenever Officer of Shared Skin deals combat damage to a player or noncreature permanent, you may discard all the cards in your hand. If you do, draw that many cards.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/141.png" num="159">ORC</set>
@@ -2535,7 +2535,7 @@ When Infernal Middleman enters, if you cast it, choose one —
 		</card>
 		<card>
 			<name>Ravener of the Docks</name>
-			<text>Betrayal {3}{R} (You may cast this spell for {3}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {3}{R} (You may cast this spell for {3}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Trample
 At the beginning of your end step, sacrifice Ravener of the Docks unless you&apos;ve sacrificed a permanent this turn.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/144.png" num="164">ORC</set>
@@ -2852,7 +2852,7 @@ Whenever Faceless Hound attacks while there are four or more card types among ca
 		</card>
 		<card>
 			<name>Chewer of Deals</name>
-			<text>Betrayal {1}{G} (You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{G} (You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Chewer of Deals deals combat damage to a player or noncreature permanent, you may destroy target artifact or enchantment.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/ORC-files/img/162.png" num="185">ORC</set>
 			<prop>
@@ -3426,7 +3426,7 @@ Whenever one or more creatures you control deal combat damage to a player, inves
 		</card>
 		<card>
 			<name>Gentle Collector</name>
-			<text>Betrayal {2}{W}{W} (You may cast this spell for {2}{W}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {2}{W}{W} (You may cast this spell for {2}{W}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 When Gentle Collector enters, if you cast it, creatures you control gain indestructible until end of turn. Untap them.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/196.png" num="18">ORC</set>
 			<prop>
@@ -3534,7 +3534,7 @@ Whenever Cleaner&apos;s Hammer or another Warrior you control enters or becomes 
 		</card>
 		<card>
 			<name>Unclocked Apparition</name>
-			<text>Betrayal {1}{U} (You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{U} (You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever one or more creatures you control deals combat damage to a player or noncreature permanent, you may exile one of them. Return it to the battlefield at the beginning of the next opponent&apos;s end step.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/202.png" num="88">ORC</set>
 			<prop>
@@ -3656,7 +3656,7 @@ At the beginning of your upkeep, if you control a Demon, you lose 3 life.</text>
 		</card>
 		<card>
 			<name>Turncoat Officer</name>
-			<text>Betrayal {2}{R}{R} (You may cast this spell for {2}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {2}{R}{R} (You may cast this spell for {2}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Turncoat Officer deals combat damage to a player or noncreature permanent, if it&apos;s the first combat phase of the turn, untap each other creature you control. They gain haste until end of turn. After this phase there&apos;s is an additional combat phase.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/209.png" num="173">ORC</set>
 			<prop>
@@ -3674,7 +3674,7 @@ Whenever Turncoat Officer deals combat damage to a player or noncreature permane
 		</card>
 		<card>
 			<name>District Broker</name>
-			<text>Betrayal {1}{G} (You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {1}{G} (You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever District Broker deals combat damage to a player or noncreature permanent, create a tapped colorless basic land token named Wastes with &quot;{T}: Add {C}.&quot;</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/210.png" num="195">ORC</set>
 			<prop>
@@ -3816,7 +3816,7 @@ When Favor Traded in Uneven Hands enters or is defeated, look at the top four ca
 		</card>
 		<card>
 			<name>Death&apos;s Favorite Pet</name>
-			<text>Betrayal {2}{B}{B} (You may cast this spell for {2}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {2}{B}{B} (You may cast this spell for {2}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Death&apos;s Favorite Pet deals combat damage to a player or noncreature permanent, exile target creature card from a graveyard. Put a creature counter that&apos;s a copy of that creature on a permanent you control. (The counter becomes a creature token when the permanent it is on leaves.)</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/218.png" num="101">ORC</set>
 			<prop>
@@ -4172,7 +4172,7 @@ Creatures you control with base power 2 or less have hexproof.</text>
 		</card>
 		<card>
 			<name>Damien, Painter of All Colors</name>
-			<text>Betrayal {2}{G}{G}{U}{U} (You may cast this spell for {2}{G}{G}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {2}{G}{G}{U}{U} (You may cast this spell for {2}{G}{G}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Damien deals combat damage to a player or noncreature permanent, create a token that&apos;s a copy of target permanent you control that didn&apos;t enter this turn. If its mana value is 2 or less, create two of those tokens instead.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/238.png" num="251">ORC</set>
 			<prop>
@@ -4190,7 +4190,7 @@ Whenever Damien deals combat damage to a player or noncreature permanent, create
 		</card>
 		<card>
 			<name>Slumberleech</name>
-			<text>Betrayal {U}{B} (You may cast this spell for {U}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {U}{B} (You may cast this spell for {U}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Flying
 Whenever a creature you control deals combat damage to an opponent, that player gets a poison counter. If that creature entered this turn, that player gets two poison counters instead.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/239.png" num="231">ORC</set>
@@ -4209,7 +4209,7 @@ Whenever a creature you control deals combat damage to an opponent, that player 
 		</card>
 		<card>
 			<name>Dealer of Ruin</name>
-			<text>Betrayal {B}{R} (You may cast this spell for {B}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {B}{R} (You may cast this spell for {B}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Whenever Dealer of Ruin deals combat damage to a player or noncreature permanent, defending player loses 3 life unless they sacrifice a nonland permanent.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/ORC-files/img/240.png" num="233">ORC</set>
 			<prop>
@@ -4334,7 +4334,7 @@ You may cast creature spells as copies of Baneslayer Angel. (Baneslayer Angel is
 		</card>
 		<card>
 			<name>Blinking Horizon</name>
-			<text>Betrayal {2}{U}{U} (You may cast this spell for {2}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)
+			<text>Betrayal {2}{U}{U} (You may cast this spell for {2}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)
 Flash
 Flying
 When Blinking Horizon enters, target nonland permanent or permanent spell&apos;s owner puts it on their choice of the top or bottom of their library.</text>

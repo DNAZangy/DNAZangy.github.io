@@ -1,4 +1,749 @@
-﻿VERSION 8 CHANGELOG
+﻿VERSION 9 CHANGELOG
+====================
+
+Quartz Titan added.
+
+Marble Titan removed.
+
+March of the Faithful
+rules_text: At the beginning of your end step, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+Whenever a Hero you control with power 5 or greater attacks, untap it. It gains lifelink until end of turn. => At the beginning of your end step, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+Whenever a Hero you control with power 5 or greater attacks, untap it. It gains lifelink until end of turn.
+
+Reclamation of the Lost
+
+Village Sprites
+
+Sunken Effigy
+
+Fortune's Call
+rules_text: Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+Create a Shard token. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i] => Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+Create a Shard token. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i]
+
+Crown's Captain
+
+Oathsworn Sentinel
+
+Radiant Rebuke
+
+Harmony of the Herd
+
+Panicked Courier
+
+Snowfield Oracle
+
+Petition the Crown
+
+Plan of Ambush
+
+Faithful Stray
+
+Chosen Enforcer
+
+Relic of Unbroken Resolve
+rules_text: When Relic of Unbroken Resolve enters, outfit your Hero. Then attach Relic of Unbroken Resolve to a Hero you control. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+Equipped creature gets +1/+0 and has flying.
+Equip {5} => When Relic of Unbroken Resolve enters, outfit your Hero. Then attach Relic of Unbroken Resolve to a Hero you control. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+Equipped creature gets +1/+0 and has flying.
+Equip {5}
+
+Purifying Strike
+
+Blessing of a Bright Road
+
+Skorntud Pureblade
+
+Severed Path
+
+Overeager Retriever
+
+Kazhtud Adventurer
+
+Comfort of Friends
+rules_text: Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+Splice onto sorcery {2}{W} [i](As you cast a sorcery spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)[/i] => Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+Splice onto sorcery {2}{W} [i](As you cast a sorcery spell, you may reveal this card from your hand and pay its splice cost. If you do, add this card's effects to that spell.)[/i]
+
+Chisel
+
+Vision of the Horizon
+
+Stolen Reflection
+
+Solitary Departure
+
+Arcane Resonance
+
+Old Friends, New Roads
+
+Rush for Supplies
+
+Stalking Dread
+
+Koad-Kozh Scout
+
+Kozhtud Lorekeeper
+rules_text: When you draw your second card each turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+Whenever a Hero you control dies, create a Shard token. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i] => When you draw your second card each turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+Whenever a Hero you control dies, create a Shard token. [i](It's an enchantment with “{2}, Sacrifice this token: Scry 1, then draw a card.”)[/i]
+
+Handy Trufflets
+
+Mortud Plunderer
+
+Keeper of the First Mask
+
+Hidden Gambit
+
+Kozhtud Echomage
+
+Adventurer's Bounty
+rules_text: Draw three cards.
+Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Draw three cards.
+Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Portentous Flock
+
+Sudden Escape
+rules_text: Tap target nonland permanent you don't control and put a stun counter on it.
+Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Tap target nonland permanent you don't control and put a stun counter on it.
+Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Brine Nullifier
+
+Leyline Portal
+
+Unexpected Advice
+
+Foretold Journey
+rules_text: When Foretold Journey enters, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+Whenever you draw your second card each turn, put a +1/+1 counter on target creature you control. => When Foretold Journey enters, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+Whenever you draw your second card each turn, put a +1/+1 counter on target creature you control.
+
+Currentbender
+
+Overwhelming Racket
+
+Prepare for the Unknown
+
+Eyes on the Depths
+
+Sunken Chronicles
+
+Oozing Grasp
+
+Humbling Hex
+
+Canopy Sentry
+rules_text: Flying, prowess
+Whenever you cast a spell during combat or during an opponent's turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Flying, prowess
+Whenever you cast a spell during combat or during an opponent's turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Witching Well
+
+Abyssal Parasite
+rules_text: Menace
+When Abyssal Parasite enters or attacks, each player discards a card. For each player who didn't discard a nonland card this way, that player sacrifices a non-Horror creature. => Menace
+Whenever Abyssal Parasite enters or attacks, each player discards a card. For each player who didn't discard a nonland card this way, that player sacrifices a non-Horror creature.
+
+Hunvreg, Dreamer Unbound
+
+Karchar-Tan Archdemon
+
+Identity Schism
+
+Surrender to Darkness
+
+Hellfire Judgment
+
+Noztud Invaders
+
+Fluttering Dread
+
+Paolig, Ledgerkeeper
+
+Noztud Soulsinger
+
+Severed Lifelines
+
+Tual, Vessel of Karchar-Tan
+
+Weight of Corruption
+
+Awakening the Dreamer
+
+Rite of the Sewn Soul
+
+Void Altar
+
+Relentless Revenant
+
+Hordeling's Veil
+
+Grim Tooth Cannoneer
+
+By Flame and Horn
+
+Mythseeker Dragon
+
+Bisclavret Alpha
+
+Lidija's Emissary
+rules_text: Flash
+Prowess
+Whenever you cast your first spell during combat or during an opponent's turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Flash
+Prowess
+Whenever you cast your first spell during combat or during an opponent's turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Kindled Hearts
+
+Searing Flare
+
+All-Out Onslaught
+rules_text: Outfit your Hero. Create a token that's a copy of it. Heroes you control gain haste until end of turn. At the beginning of the next end step, sacrifice all Heroes you control. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Outfit your Hero. Create a token that's a copy of it. Heroes you control gain haste until end of turn. At the beginning of the next end step, sacrifice all Heroes you control. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Combination Assault
+
+Student of the Crown
+
+Dormant Heartstone
+
+Firecliff Tyrant
+
+Day at the Springs
+rules_text: Flash
+When Day at the Springs enters, create two 2/2 white Warrior creature tokens. 
+Whenever a creature you control attacks, add {R}. Until end of combat, you don't lose this mana as steps and phases end. => Flash
+When Day at the Springs enters, create two 2/2 white Warrior creature tokens.
+Whenever a creature you control attacks, add {R}. Until end of combat, you don't lose this mana as steps and phases end.
+
+Sotud Balladeer
+
+Keen-Eyed Broker
+
+Eager Fetcher
+
+Thornhill Sapper
+rules_text: Whenever one or more land cards are put into your graveyard from anywhere Thornhill Sapper deals 1 damage to each opponent and each battle they protect. => Whenever one or more land cards are put into your graveyard from anywhere, Thornhill Sapper deals 1 damage to each opponent and each battle they protect.
+
+Exploding Volley
+
+Daring Sweethearts
+
+Scorching Sweep
+
+Hirtud Commander
+rules_text: Hero creatures you control have haste and attack each combat if able.
+At the beginning of combat on your turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Hero creatures you control have haste and attack each combat if able.
+At the beginning of combat on your turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Shoreline Cartographers
+
+Fireside Vigil
+
+Eager Freelancer
+
+Alleyway Ambush
+
+Tavern Chronicler
+
+Glittering Find
+
+Seed of Potential
+
+Emboldened Strike
+rules_text: Target creature you control gets +2/+0 until end of turn. When that creature dies this turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Target creature you control gets +2/+0 until end of turn. When that creature dies this turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Quell
+
+Hallowed Karvarzh
+
+Descent into the Belly
+
+Call to Council
+rules_text: Search your library for up to two creature cards with different names, reveal them, then put them into your hand. If you spent seven or more mana to cast this spell, put them onto the battlefield instead of your hand. => Search your library for up to two creature cards with different names, reveal them, put them into your hand, then shuffle. If you spent seven or more mana to cast this spell, put them onto the battlefield instead of your hand.
+
+Wayfarer's Inquiry
+
+Bustling Waypoint
+
+Trailblazer's Call
+
+Request the Worthy
+rules_text: [i](As this enters, choose an opponent to protect it. You can attack it.)[/i]
+As Request the Worthy enters, search your library for a green creature card and exile it. Put a number of defense counters on Request the Worthy equal to that creature's mana value. 
+When Request the Worthy is defeated, put the exiled creature card onto the battlefield under your control. => [i](As this enters, choose an opponent to protect it. You can attack it.)[/i]
+As Request the Worthy enters, search your library for a green creature card, exile it, then shuffle. Put a number of defense counters on Request the Worthy equal to that creature's mana value.
+When Request the Worthy is defeated, put the exiled creature card onto the battlefield under your control.
+
+Rallied Survivor
+rules_text: Vigilance, reach
+{T}: Add one mana of any color.
+{T}: Add two mana of any color. Spend this mana only to pay additional costs of spells. => Reach, vigilance
+{T}: Add one mana of any color.
+{T}: Add two mana of any color. Spend this mana only to pay additional costs of spells.
+
+Thicketstrung Bow
+
+Teodtud Wanderer
+
+Canopy's Threshold
+
+Mentor's Trial
+rules_text: [i](As this enters, choose an opponent to protect it. You can attack it.)[/i]
+When Mentor's Trial enters or is defeated, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => [i](As this enters, choose an opponent to protect it. You can attack it.)[/i]
+When Mentor's Trial enters or is defeated, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Tundra Mammoth
+
+Bloodied Bleizgarv
+
+Wise Old Mentor
+
+Bro-Heol Farmers
+
+Teller of Tall Tales
+
+Offer Compliance
+
+Pevartud Partygoer
+rules_text: [i]Landfall[/i] — Whenever a land you control enters, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => [i]Landfall[/i] — Whenever a land you control enters, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Bisclavret Protector
+rules_text: Whenever Bisclavret Protector enters or dies, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Whenever Bisclavret Protector enters or dies, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Roaming Broodwurm
+rules_text: Trample, reach
+{2}, Sacrifice a land: Return Roaming Broodwurm from your graveyard to your hand. Activate only as a sorcery. => Reach, trample
+{2}, Sacrifice a land: Return Roaming Broodwurm from your graveyard to your hand. Activate only as a sorcery.
+
+Wayfarer's Respite
+
+Courtyard Drills
+
+Warden's Blessing
+
+Aspiring Delver
+rules_text: When Aspiring Delver dies, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => When Aspiring Delver dies, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Convicted Strike
+
+Omen of Harvests
+
+Melganez, Patient Oracle
+
+High City Augur
+
+Resolve of the Road
+rules_text: When Resolve of the Road enters and whenever you draw your second card each turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => When Resolve of the Road enters and whenever you draw your second card each turn, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Swimming with Sharks
+
+Ankou of Empty Cradles
+
+Specter of Restless Nights
+
+Their Blind Eyes See
+
+Karchar-Tan Adept
+
+Feed the Maw
+
+Catastrophe on Dead Wings
+
+Startled Bleizgarv
+
+Arzur, Veteran Storyteller
+
+Grim Tooth Privateer
+rules_text: Whenever Grim Tooth Privateer enters, put two +1/+1 counters on up to one target land you control. It becomes a 0/0 land creature with haste. 
+Whenever a land creature dies or is exiled, return it to the battlefield tapped. => Whenever Grim Tooth Privateer enters, put two +1/+1 counters on up to one target land you control. It becomes a 0/0 land creature with haste.
+Whenever a land creature dies or is exiled, return it to the battlefield tapped.
+
+Slimy Colossus
+
+Waypoint Veteran
+
+Horns of the Silent Glade
+
+Tual, Sworn Shieldmate
+
+Skittering Anaon
+
+Ossuary Priest
+
+Reckoning of Flesh
+
+Brieg, Treasure Seeker
+
+Searing Adorcism
+
+A Worthy Toast
+
+Emberspark Butterfly
+
+Melancholic Maw
+
+Final Misstep
+
+Shambling Moss
+rules_text: When Shambling Moss enters or attacks, you may note a card type that hasn't been noted by Shambling Moss. Return a card of that type from your graveyard to your hand.
+When Shambling Moss dies, exile it. => Whenever Shambling Moss enters or attacks, you may note a card type that hasn't been noted by Shambling Moss. Return a card of that type from your graveyard to your hand.
+When Shambling Moss dies, exile it.
+
+Grim Vanguards
+
+Waypoint Outfitter
+
+Houarn, Unbroken Spirit
+
+Unassuming Edge
+
+Path to the Horizon
+
+Azure Maned Custodian
+
+Curse of Chains
+
+Teodtud Drunkard
+
+Heartwood Guardian
+
+Tales of the Road
+
+Rally to Arms
+
+Charted Respite
+
+Roaming Bastion
+
+Hand of the Unworthy
+
+Scuttling Coffer
+
+Distant Karo Stone
+
+Seal to the Dead Dreamer
+
+Adventurer's Spoils
+rules_text: When Adventurer's Spoils enters, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+{1}, {T}: Add one mana of any color. => When Adventurer's Spoils enters, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+{1}, {T}: Add one mana of any color.
+
+Overgrown Warden
+
+Expedition Map
+
+Not-So-Subtle Chest
+
+Solemn Simulacrum
+
+Revel Pot
+
+Warding Flock
+
+Lover's Peak
+
+Bastion of Eternal Vigil
+
+Sinking Hovel
+
+Ashen Pagoda
+
+Predator's Shallows
+
+Abandoned Borough
+
+Fecund Threshold
+
+Smoldering Passage
+
+Maw of Karchar-Tan
+
+Ash Barrens
+
+Barren Desolation
+
+Cloistered Yew
+
+Crumbling Ruin
+
+Dour Mountainside
+
+Drowned Mire
+
+Evolving Wilds
+
+Floodwater Depths
+
+Geyser Fields
+
+Grim Bastion
+
+Hellfire Crater
+
+Hermit's River
+
+Leechridden Swamp
+
+Gorre-Kêr Downtown
+
+Lurking Lake
+
+Macabre Pools
+
+Midnight Gate
+
+Overgrown Mire
+
+Path of the Unremembered
+
+Putrid Corcass
+
+Shardstone Rift
+
+Shimmering Beach
+
+Smoldering Remains
+
+Solemn Bastion
+
+Stagnating Marsh
+
+Stained Grove
+
+Sweeping Mire
+
+Terramorphic Expanse
+
+Tranquil Heath
+
+Uneasy Lakeside
+
+Unrivaled Peak
+
+Verdant Canyon
+
+Wayfarer's Shrine
+
+Whispering Grotto
+
+Hero's Path
+
+Valiant Expedition
+
+Price of Ambition
+rules_text: {3}{B}, Sacrifice a creature: Draw a card.
+Whenever a nontoken creature you control dies, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => {3}{B}, Sacrifice a creature: Draw a card.
+Whenever a nontoken creature you control dies, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Collapsing Halls
+
+Harbinger of Calamity
+
+Rugged Mire
+
+Remote Trail
+
+Persistent Remnant
+
+Withering Grace
+
+Steed of the Dreamer
+
+Proving Shelter
+rules_text: {T}: Add {C}.
+{6}, {T}: Outfit your Hero. Activate only outside of combat. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => {T}: Add {C}.
+{6}, {T}: Outfit your Hero. Activate only outside of combat. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Yann, Steadfast Mage
+
+Yaromir, Oathsworn
+rules_text: Whenever you activate one of Yaromir, Oathsworn's loyalty abilities, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+[+1]: You gain 1 life for each permanent you control that's attached to another permanent.
+[-X]: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield. => Whenever you activate one of Yaromir, Oathsworn's loyalty abilities, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+[+1]: You gain 1 life for each permanent you control that's attached to another permanent.
+[-X]: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield.
+special_text: Whenever you activate one of Yaromir, Oathsworn's loyalty abilities, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+[+1]: You gain 1 life for each permanent you control that's attached to another permanent.
+[-X]: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield. => Whenever you activate one of Yaromir, Oathsworn's loyalty abilities, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+[+1]: You gain 1 life for each permanent you control that's attached to another permanent.
+[-X]: Return target artifact or enchantment card with mana value X or less from your graveyard to the battlefield.
+
+Gorre-Kêr Tinkerer
+
+Clotaire, Keen Artificer
+
+Kozhtud Elder
+
+Yann, Fledgling Mage
+
+Rambling Jetins
+
+Kir Kahroba, Seeker
+
+Lumbering Drifter
+
+Mor-Glas Resonator
+
+Roadside Oracle
+
+Mor-Glas Stalker
+
+Achim, Rift Walker
+
+Ciar, Grave Scavenger
+
+Amaltheos, Cursed to Wander
+
+Rajabu, Seasoned Inferno
+
+Toultud Jailer
+
+Toultud Raider
+
+Lure of the High City
+
+Reckless Wrecker
+
+Rajabu, Lavamancer
+rules_text: [+1]: You may discard a card or sacrifice an artifact. If you do, draw a card.
+[-2]: Exile two cards from your graveyard. If you do, Rajabu deals 2 damage to any target => [+1]: You may discard a card or sacrifice an artifact. If you do, draw a card.
+[-2]: Exile two cards from your graveyard. If you do, Rajabu deals 2 damage to any target.
+special_text: [+1]: You may discard a card or sacrifice an artifact. If you do, draw a card.
+[-2]: Exile two cards from your graveyard. If you do, Rajabu deals 2 damage to any target => [+1]: You may discard a card or sacrifice an artifact. If you do, draw a card.
+[-2]: Exile two cards from your graveyard. If you do, Rajabu deals 2 damage to any target.
+
+Earthsplitter Wurm
+
+Tunnel Basilisk
+rules_text: When Tunnel Basilisk enters or attacks, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i] => Whenever Tunnel Basilisk enters or attacks, outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+
+Erwan, Proven Blade
+
+Lidija, Voice of Koad-Kozh
+
+Gulch Croaker
+
+Sleuth of Bears
+
+Blighted Viper
+
+Erwan, the Untested
+
+Ceiling Lurker
+rules_text: Vigilance, reach => Reach, vigilance
+
+Bessie, Broodmother
+
+Erwan and Yann, Together
+rules_text: [+1]: Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+[-2]: Exile target nonland permanent with mana value less than or equal to the total number of planeswalkers and tokens you control.
+[-5]: You get an emblem with “Creatures you control are Heroes in addition to their types.” => [+1]: Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+[-2]: Exile target nonland permanent with mana value less than or equal to the total number of planeswalkers and tokens you control.
+[-5]: You get an emblem with “Creatures you control are Heroes in addition to their types.”
+special_text: [+1]: Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero token first.)[/i]
+[-2]: Exile target nonland permanent with mana value less than or equal to the total number of planeswalkers and tokens you control.
+[-5]: You get an emblem with “Creatures you control are Heroes in addition to their types.” => [+1]: Outfit your Hero. [i](Progress down your Hero's path. If you control no Heroes, create a 1/1 Hero creature token first.)[/i]
+[-2]: Exile target nonland permanent with mana value less than or equal to the total number of planeswalkers and tokens you control.
+[-5]: You get an emblem with “Creatures you control are Heroes in addition to their types.”
+
+Enora, Shield of the Pack
+
+Mor-Glas Megalodon
+
+Lonestanding Bastion
+
+River of Frozen Regret
+
+Levitating Glade
+
+Roaring Falls
+
+Drained Timbers
+
+Somber Meadow
+
+Karchar-Tan
+
+Kêr-Is
+
+Kof-Braz, the Great Belly
+
+Toull-Gouloù, Hole of Light
+
+Elemental
+
+Faerie
+
+Berserker
+
+Knight
+
+Warrior
+
+Turtle
+
+Warlock
+rules_text: Whenever this creature dies, it deals 2 damage to target opponent or battle. => When this creature dies, it deals 2 damage to target opponent or battle.
+
+Treasure
+
+Weapon
+
+Fighter Hero
+
+Shard
+
+Demon
+
+Zombie
+
+Clotaire, Bound by Darkness
+rules_text: Clotaire enters with a lifelink and deathtouch counter on him if {B} was spent to cast him.
+[+2]: Create a Weapon token.
+[-3]: Clotaire deals 3 damage to target tapped creature. 
+[-2]: Move any number of counters from permanents you control onto target Equipment. It gains “Equipped creature gets +2/+2 and has all abilities of keyword counters on this Equipment.” => Clotaire enters with a lifelink and deathtouch counter on him if {B} was spent to cast him.
+[+2]: Create a Weapon token.
+[-3]: Clotaire deals 3 damage to target tapped creature.
+[-2]: Move any number of counters from permanents you control onto target Equipment. It gains “Equipped creature gets +2/+2 and has all abilities of keyword counters on this Equipment.”
+special_text: Clotaire enters with a lifelink and deathtouch counter on him if {B} was spent to cast him.
+[+2]: Create a Weapon token.
+[-3]: Clotaire deals 3 damage to target tapped creature. 
+[-2]: Move any number of counters from permanents you control onto target Equipment. It gains “Equipped creature gets +2/+2 and has all abilities of keyword counters on this Equipment.” => Clotaire enters with a lifelink and deathtouch counter on him if {B} was spent to cast him.
+[+2]: Create a Weapon token.
+[-3]: Clotaire deals 3 damage to target tapped creature.
+[-2]: Move any number of counters from permanents you control onto target Equipment. It gains “Equipped creature gets +2/+2 and has all abilities of keyword counters on this Equipment.”
+
+Grim Tooth Marauder
+
+Shark
+
+Demon
+
+Everywhere
+
+Hero
+
+Caster Hero
+
+Practiced Hero
+
+Slayer Hero
+
+Explorer Hero 2
+
+Seasoned Hero
+
+Seasoned Explorer Hero
+
+Archmage Hero
+
+Hero of Tacheen
+
+
+VERSION 8 CHANGELOG
 ====================
 
 No changes.

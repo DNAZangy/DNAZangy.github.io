@@ -1,4 +1,151 @@
-﻿VERSION 13 CHANGELOG
+﻿VERSION 14 CHANGELOG
+====================
+
+
+
+Asset Protection Manager
+rules_text: Betrayal {3}{W} [i](You may cast this spell for {3}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+When Asset Protection Manager enters, exile target nonland permanent an opponent controls until Asset Protection Manager leaves the battlefield. => Betrayal {3}{W} [i](You may cast this spell for {3}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+When Asset Protection Manager enters, exile target nonland permanent an opponent controls until Asset Protection Manager leaves the battlefield.
+
+Sleuth of the Deep Hours
+rules_text: Betrayal {1}{U} [i](You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Sleuth of the Deep Hours deals combat damage to a player or noncreature permanent, draw a card. => Betrayal {1}{U} [i](You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Sleuth of the Deep Hours deals combat damage to a player or noncreature permanent, draw a card.
+
+Brute of the Velvet Rope
+rules_text: Betrayal {3}{U} [i](You may cast this spell for {3}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+When Brute of the Velvet Rope enters, return target creature to its owner's hand. If Brute of the Velvet Rope betrayed a creature, instead you may have that creature's owner puts it on the top or bottom of their library. => Betrayal {3}{U} [i](You may cast this spell for {3}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+When Brute of the Velvet Rope enters, return target creature to its owner's hand. If Brute of the Velvet Rope betrayed a creature, instead you may have that creature's owner puts it on the top or bottom of their library.
+
+Lorre Bagman
+rules_text: Betrayal {1}{B} [i](You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Lorre Bagman deals combat damage to a player or noncreature permanent, create a tapped Treasure token. => Betrayal {1}{B} [i](You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Lorre Bagman deals combat damage to a player or noncreature permanent, create a tapped Treasure token.
+
+Whisperer to the Chthonic
+rules_text: Betrayal {3}{B} [i](You may cast this spell for {3}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Whisperer to the Chthonic deals combat damage to a player or noncreature permanent, you may return target creature card from your graveyard to your hand. => Betrayal {3}{B} [i](You may cast this spell for {3}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Whisperer to the Chthonic deals combat damage to a player or noncreature permanent, you may return target creature card from your graveyard to your hand.
+
+Precinct Director
+rules_text: Betrayal {R} [i](You may cast this spell for {R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+When Precinct Director enters, target creature gets +1/+0 and gains first strike until end of turn. => Betrayal {R} [i](You may cast this spell for {R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+When Precinct Director enters, target creature gets +1/+0 and gains first strike until end of turn.
+
+Chum Collector
+rules_text: Betrayal {4}{R} [i](You may cast this spell for {4}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Trample
+When Chum Collector enters, you may have it deal 3 damage to any target. => Betrayal {4}{R} [i](You may cast this spell for {4}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Trample
+When Chum Collector enters, you may have it deal 3 damage to any target.
+
+Furline Smuggler
+rules_text: Betrayal {G} [i](You may cast this spell for {G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+When Furline Smuggler enters, target creature gains trample until end of turn. => Betrayal {G} [i](You may cast this spell for {G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+When Furline Smuggler enters, target creature gains trample until end of turn.
+
+Catscratch Bouncer
+rules_text: Betrayal {3}{G} [i](You may cast this spell for {3}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Catscratch Bouncer deals combat damage to a player or noncreature permanent, create a 1/1 red Rogue creature token. => Betrayal {3}{G} [i](You may cast this spell for {3}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Catscratch Bouncer deals combat damage to a player or noncreature permanent, create a 1/1 red Rogue creature token.
+
+Herald of Unity
+rules_text: Betrayal {4}{W} [i](You may cast this spell for {4}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Flying
+When Herald of Unity enters, if you cast it, return target permanent card with mana value 3 or less from your graveyard to the battlefield. => Betrayal {4}{W} [i](You may cast this spell for {4}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Flying
+When Herald of Unity enters, if you cast it, return target permanent card with mana value 3 or less from your graveyard to the battlefield.
+
+Hardline Enforcer
+rules_text: Betrayal {1}{U} [i](You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+When Hardline Enforcer enters, target creature phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i] => Betrayal {1}{U} [i](You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+When Hardline Enforcer enters, target creature phases out. [i](Treat it and anything attached to it as though they don't exist until its controller's next turn.)[/i]
+
+Threadcloaked Operative
+rules_text: Betrayal {1}{B} [i](You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Menace
+Whenever Threadcloaked Operative deals combat damage to a player or noncreature permanent, each opponent discards a card. => Betrayal {1}{B} [i](You may cast this spell for {1}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Menace
+Whenever Threadcloaked Operative deals combat damage to a player or noncreature permanent, each opponent discards a card.
+
+Smooth-Tongued Extractor
+rules_text: Betrayal {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Smooth-Tongued Extractor deals combat damage to a player or noncreature permanent, mill three cards, then return a card milled this way to your hand. => Betrayal {1}{B}{B} [i](You may cast this spell for {1}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Smooth-Tongued Extractor deals combat damage to a player or noncreature permanent, mill three cards, then return a card milled this way to your hand.
+
+Officer of Shared Skin
+rules_text: Betrayal {1}{R}{R} [i](You may cast this spell for {1}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Menace
+Whenever Officer of Shared Skin deals combat damage to a player or noncreature permanent, you may discard all the cards in your hand. If you do, draw that many cards. => Betrayal {1}{R}{R} [i](You may cast this spell for {1}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Menace
+Whenever Officer of Shared Skin deals combat damage to a player or noncreature permanent, you may discard all the cards in your hand. If you do, draw that many cards.
+
+Ravener of the Docks
+rules_text: Betrayal {3}{R} [i](You may cast this spell for {3}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Trample
+At the beginning of your end step, sacrifice Ravener of the Docks unless you've sacrificed a permanent this turn. => Betrayal {3}{R} [i](You may cast this spell for {3}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Trample
+At the beginning of your end step, sacrifice Ravener of the Docks unless you've sacrificed a permanent this turn.
+
+Chewer of Deals
+rules_text: Betrayal {1}{G} [i](You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Chewer of Deals deals combat damage to a player or noncreature permanent, you may destroy target artifact or enchantment. => Betrayal {1}{G} [i](You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Chewer of Deals deals combat damage to a player or noncreature permanent, you may destroy target artifact or enchantment.
+
+Gentle Collector
+rules_text: Betrayal {2}{W}{W} [i](You may cast this spell for {2}{W}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+When Gentle Collector enters, if you cast it, creatures you control gain indestructible until end of turn. Untap them. => Betrayal {2}{W}{W} [i](You may cast this spell for {2}{W}{W} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+When Gentle Collector enters, if you cast it, creatures you control gain indestructible until end of turn. Untap them.
+
+Unclocked Apparition
+rules_text: Betrayal {1}{U} [i](You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever one or more creatures you control deals combat damage to a player or noncreature permanent, you may exile one of them. Return it to the battlefield at the beginning of the next opponent's end step. => Betrayal {1}{U} [i](You may cast this spell for {1}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever one or more creatures you control deals combat damage to a player or noncreature permanent, you may exile one of them. Return it to the battlefield at the beginning of the next opponent's end step.
+
+Turncoat Officer
+rules_text: Betrayal {2}{R}{R} [i](You may cast this spell for {2}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Turncoat Officer deals combat damage to a player or noncreature permanent, if it's the first combat phase of the turn, untap each other creature you control. They gain haste until end of turn. After this phase there's is an additional combat phase. => Betrayal {2}{R}{R} [i](You may cast this spell for {2}{R}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Turncoat Officer deals combat damage to a player or noncreature permanent, if it's the first combat phase of the turn, untap each other creature you control. They gain haste until end of turn. After this phase there's is an additional combat phase.
+
+District Broker
+rules_text: Betrayal {1}{G} [i](You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever District Broker deals combat damage to a player or noncreature permanent, create a tapped colorless basic land token named Wastes with “{T}: Add {C}.” => Betrayal {1}{G} [i](You may cast this spell for {1}{G} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever District Broker deals combat damage to a player or noncreature permanent, create a tapped colorless basic land token named Wastes with “{T}: Add {C}.”
+
+Death's Favorite Pet
+rules_text: Betrayal {2}{B}{B} [i](You may cast this spell for {2}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Death's Favorite Pet deals combat damage to a player or noncreature permanent, exile target creature card from a graveyard. Put a creature counter that's a copy of that creature on a permanent you control. [i](The counter becomes a creature token when the permanent it is on leaves.)[/i] => Betrayal {2}{B}{B} [i](You may cast this spell for {2}{B}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Death's Favorite Pet deals combat damage to a player or noncreature permanent, exile target creature card from a graveyard. Put a creature counter that's a copy of that creature on a permanent you control. [i](The counter becomes a creature token when the permanent it is on leaves.)[/i]
+
+Damien, Painter of All Colors
+rules_text: Betrayal {2}{G}{G}{U}{U} [i](You may cast this spell for {2}{G}{G}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Damien deals combat damage to a player or noncreature permanent, create a token that's a copy of target permanent you control that didn't enter this turn. If its mana value is 2 or less, create two of those tokens instead. => Betrayal {2}{G}{G}{U}{U} [i](You may cast this spell for {2}{G}{G}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Damien deals combat damage to a player or noncreature permanent, create a token that's a copy of target permanent you control that didn't enter this turn. If its mana value is 2 or less, create two of those tokens instead.
+
+Slumberleech
+rules_text: Betrayal {U}{B} [i](You may cast this spell for {U}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Flying
+Whenever a creature you control deals combat damage to an opponent, that player gets a poison counter. If that creature entered this turn, that player gets two poison counters instead. => Betrayal {U}{B} [i](You may cast this spell for {U}{B} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Flying
+Whenever a creature you control deals combat damage to an opponent, that player gets a poison counter. If that creature entered this turn, that player gets two poison counters instead.
+
+Dealer of Ruin
+rules_text: Betrayal {B}{R} [i](You may cast this spell for {B}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Whenever Dealer of Ruin deals combat damage to a player or noncreature permanent, defending player loses 3 life unless they sacrifice a nonland permanent. => Betrayal {B}{R} [i](You may cast this spell for {B}{R} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Whenever Dealer of Ruin deals combat damage to a player or noncreature permanent, defending player loses 3 life unless they sacrifice a nonland permanent.
+
+Blinking Horizon
+rules_text: Betrayal {2}{U}{U} [i](You may cast this spell for {2}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When it does, draw a card.)[/i]
+Flash
+Flying
+When Blinking Horizon enters, target nonland permanent or permanent spell's owner puts it on their choice of the top or bottom of their library. => Betrayal {2}{U}{U} [i](You may cast this spell for {2}{U}{U} if you also sacrifice an unblocked attacker during the declare blockers step. It enters tapped and attacking. When you do, draw a card.)[/i]
+Flash
+Flying
+When Blinking Horizon enters, target nonland permanent or permanent spell's owner puts it on their choice of the top or bottom of their library.
+
+
+VERSION 13 CHANGELOG
 ====================
 
 

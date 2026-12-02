@@ -1,4 +1,914 @@
-﻿VERSION 2 CHANGELOG
+﻿VERSION 3 CHANGELOG
+====================
+
+
+
+Training Dummy
+
+Inherited Scythe
+
+Construction Zone
+
+Instructor of Untold Secrets
+
+Vengeant Husk
+
+Starcrossed Savior
+
+Professor of Fright
+
+Reckless Firestarter
+
+Oni-Blooded Retainer
+
+Dealer of Undeath
+
+Concavity of the Rainbow
+
+Anguished Decree
+
+Futile Endeavor
+
+Endless Nights
+
+Burst of the Silent Snake
+
+Afternoon Snack
+
+Lethargic First Year
+
+Pugnacious Paragon
+
+Workout Mentor
+
+Boisterous Bright
+
+Neon Junkie Recruit
+
+Field Commander
+
+Radiant Reckoner
+
+Underground Profiteer
+
+Maw to Consume All
+
+Bullet Lance Ambush
+
+Five-Mountain Crush
+
+Training Montage
+
+Eclipse with Color
+
+Bring Color to those Astray
+
+Professor of Hidden Arts
+
+Bullheaded Recruit
+
+Prismad Reformer
+
+Heavy Artillery Monitor
+
+Delinquent Duo
+
+Vanguard of Fiery Fury
+
+Neon Junkie Kyodai
+
+Arrogant Jock
+
+Guardian of the Fray
+
+Crash Through
+
+Greater Together
+
+Dangle the Autograph
+
+Ace the Test
+
+Blessing from the Stars
+
+Stern Lecturer
+
+Academy Champion
+
+Spoiled Crusader
+rules_text: Prowess, vigilance
+{T}: Add {U}. Spend this mana only to cast a noncreature spell. => Vigilance, prowess
+{T}: Add {U}. Spend this mana only to cast a noncreature spell.
+
+Pactbinder Initiate
+
+Plucky Visionary
+
+Skyhigh Bright
+
+Tattooed Master
+
+Drown in Homework
+
+Take Recon
+
+Group Study Session
+
+Cram Week
+
+Detention
+
+Moving On, Looking Forward
+
+Swiftsteel Wonder
+
+Dawnpulse Savior
+
+Cool Kids Clique
+
+Radiant Artillery
+
+Overprotective Senior
+
+Speed Coach
+
+Uplifting Coach
+
+Afterschool Theater Club
+
+Admired Superhero
+
+Sixth Period Skippers
+
+Confine to Everywhere
+
+Moment of Decision
+
+Appeal to Sensibilities
+
+Itami, Enervated
+
+Chinatsu, Hero to All
+
+Kumiko, Brightest in the Sky
+
+Banri, Guide in the Sky
+
+The Fate-Scarred
+
+Prestigious Schoolmaster
+
+Harbinger of Fallen Fates
+
+Wings of Despair
+
+Quickwitted Adversary
+
+Placate the Demon King
+
+Lost in Everywhere
+
+Loathed Archvillain
+
+Applied Gym Coach
+
+Citycrusher Behemoth
+
+Everywhere Beckons
+
+Teamwork Makes the Dream Work
+
+Platoon Intern
+
+Starwalker
+
+Inked Diabolist
+
+Fame Chaser
+
+Faded Hero
+
+Lovely Afternoon at the Park
+
+Murmurs of Hope and Life
+
+Emissary of Foxflame
+
+Channeler of the Wilds
+
+Frazzled Destinies Entwine
+
+Harmony in Mayhem
+
+Field Trainer
+
+Dancer on the Clouds
+
+Boundless Swiftness
+
+Commune with the Cosmic Dance
+rules_text: Until end of turn, you may cast instant or sorcery spells from your graveyard. If this spell was cast from your graveyard, until end of turn, whenever you cast an instant or sorcery card, copy it. You may choose new targets for the copy. [i](Techniques are instant or sorcery spells.)[/i]
+Flashback {4}{R}{R} => Until end of turn, you may cast instant or sorcery spells from your graveyard. If this spell was cast from your graveyard whenever you cast an instant or sorcery card this turn, copy it. You may choose new targets for the copy. [i](Techniques are instant or sorcery spells.)[/i]
+Flashback {4}{R}{R}
+
+Capture the Spectrum
+
+Show Off
+
+Hallway Wanderer
+
+Hero of Resolute Will
+
+Master of Knowledge
+
+Deluge of Colors
+
+Besmear
+
+Warning Call
+
+Homeroom Bully
+
+Veracious Soultender
+
+Hearthsoul Kirin
+
+Tear the World Asunder
+
+Barrage from Above
+
+Assemble the Squad
+rules_text: Exile any number of creatures you control, then return them to the battlefield. If they were attacking and this spell was cast during combat before blockers were declared, they enter the battlefield attacking. => Exile any number of creatures you control, then return them to the battlefield. If they were attacking and this spell was cast during combat before blockers were declared, they enter attacking.
+
+Offering to Monotony
+
+Trainer of the Empty Mind
+
+Penumbra Agent
+
+Warden of Those Fallen
+
+Disciple of the Wolf
+
+Patron of Pride
+
+Extracurricular Homicide
+
+Getaway Ride
+
+Spread Thin
+
+Unexpected Losses
+
+Lost in Love
+
+Crushing Ennui
+
+Uncompromising Pillar
+rules_text: Vigilance, reach
+When Uncompromising Pillar enters, you may put a +1/+1 counter on target token you control. => Reach, vigilance
+When Uncompromising Pillar enters, you may put a +1/+1 counter on target token you control.
+
+Eclipsed Assistant
+
+Congealed Longings
+
+Star of the Class
+
+Avenging Vandal
+
+Stalwart of the New Horizon
+
+Endless Stream of Fans
+
+Behemoth Tamer
+
+Engulf in the Rainbow
+
+Pathological Altruism
+
+Battle of the Behemoths
+
+Bombardment of Colors
+
+FLARE Dominator
+
+One-Slash Aspirant
+
+Abstergent Eye
+
+Forthright Spellfist
+
+Two-Hit Prodigy
+
+Determined Underminer
+
+Stalwart Tagger
+
+Uncurbed Vengeance
+
+Whirlwind-Melting Punch
+
+Star Performance
+
+Call the Stars
+
+Overwhelming Epiphany
+
+One of the Lost Many
+
+Jaded Protector
+
+Condemned Competitor
+
+Neon Junkie Watchguard
+
+Unflinching Proctor
+
+Refraction Arcanist
+
+Hard-headed Judge
+
+Find One Another
+
+Trickling Colors
+
+Contemplate Countless Futures
+rules_text: Whenever this enchantment enters, conjure a card named Fatigue into your hand. [i](It's a colorless sorcery that costs {2} with “Draw a card.”)[/i]
+Whenever you cast a noncreature spell, target player mills two cards. => When this enchantment enters, conjure a card named Fatigue into your hand. [i](It's a colorless sorcery that costs {2} with “Draw a card.”)[/i]
+Whenever you cast a noncreature spell, target player mills two cards.
+
+Foster Inner Peace
+
+Stop and Rest
+
+Preserver of Individuality
+
+Arbiter of Endless Starlight
+
+FLARE Contender
+
+Diligent Cursebinder
+
+Nurse Practitioner
+
+Hopeful Burning-Bright
+
+Callous Hero
+
+Honor Roll Assistant
+
+Tenth-Second Precision Strike
+
+Valorous Stance
+
+Join the Pigments
+
+Reminder of Times Long Past
+
+Everything Goes On
+
+The Final Throne
+
+The Phantom Gun
+
+The Painter of Flames
+
+Internal Struggle
+
+Together Now!
+
+Boastful Finish
+
+Pieces Fall into Place
+
+Nebula of Mists
+
+Reveal Your Core Bare
+
+Frenzy of Flesh
+
+Become Nothing
+
+Convince the Aether
+
+Tether to Reality
+
+Cross the Brink
+
+The Jovial Phantasm
+
+The Quelling Star
+
+Spotlight Hogger
+
+Overwhelming Tide of Grief
+
+Aspiring Challenger
+
+Lofty Instructor
+
+Paragon of Precision
+
+Sixteen Point Punch
+
+Invoker Bright
+
+Rampaging Behemoth
+
+Blossoming Wallflower
+
+Academy Assistant
+
+Substitute Teacher
+
+Murky Demesne
+
+Mayhem Reveler
+
+Coastal Barricade
+
+Asami, Twice-Reigning Champ
+
+Embrace the Day
+
+Vainglorious Bombardier
+
+Covetous Ploy
+
+Siphoner of Otherworlds
+
+Investigative Journalism
+
+Heist of That Never Seen Before
+
+The Bandit's Grand Finale
+
+Possibilities Emerge, You Remain
+
+Shizuka, Head of the Class
+
+Neon Junkie Guardian
+rules_text: When Neon Junkie Guardian enters the battlefield, conjure a card named Fatigue and put it on top of your library. [i](It's a colorless sorcery that costs {2} with “Draw a card.”)[/i] => When Neon Junkie Guardian enters, conjure a card named Fatigue and put it on top of your library. [i](It's a colorless sorcery that costs {2} with “Draw a card.”)[/i]
+
+Kazuki, the Neon Painter
+
+Shifting Typhoon Strike
+
+Brightest Star, Darkest Shadow
+
+Admired Overachiever
+
+Wavering Academy
+
+Wavering City
+
+Wavering Alleyway
+
+Wavering Theater
+
+Wavering Playground
+
+Serene Meadow
+
+Serene Gymnasium
+
+Serene Rooftop
+
+Serene Arcade
+
+Serene Depot
+
+Imposing Stature
+
+Disperse without Care
+
+Shell of Lethargy
+
+New Murazu Gloryseeker
+
+Let the Palette Run Dry
+
+Explore New Frontiers
+
+Shed the Old Hue
+
+Encroaching Hues
+
+Star of Unimaginable Evil
+
+Tranquil Demesne
+
+Imposing Demesne
+
+Sinuous Demesne
+
+Erupting Demesne
+
+Immaculate Demesne
+
+Blossoming Demesne
+
+Entropic Demesne
+
+Ravaged Demesne
+
+Atrophic Demesne
+
+Valiant Bright
+
+FLARE Operative
+
+Platoon Commander
+
+Neon Junkie Wakagashira
+
+Hype Squad
+
+Flexible Unit Repairer
+
+Caretaker of Hidden Shrines
+
+Obsidian Elite
+
+Porcelain Elite
+
+Mount Shirogane Guardian
+
+Fatigue
+
+Banri and Kumiko, Falling Stars
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flying
+{1}{R}: Wizard
+Discard up to two cards. Draw a card and create a Treasure token for each card discarded this way.
+{7}{U}: Scout
+Shuffle your hand and graveyard into your library, then draw seven cards. If thirty-nine or more cards or more were shuffled into your library this way, you may cast any number of cards in your hand without paying their mana costs.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flying
+{1}{R}: Wizard
+Discard up to two cards. Draw a card and create a Treasure token for each card discarded this way.
+{7}{U}: Scout
+Shuffle your hand and graveyard into your library, then draw seven cards. If thirty-nine or more cards or more were shuffled into your library this way, you may cast any number of cards in your hand without paying their mana costs. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flying
+{1}{R}: Wizard
+Discard up to two cards. Draw a card and create a Treasure token for each card discarded this way.
+{7}{U}: Scout
+Shuffle your hand and graveyard into your library, then draw seven cards. If thirty-nine or more cards or more were shuffled into your library this way, you may cast any number of cards in your hand without paying their mana costs.
+
+---
+
+
+Moriko, the Jovial Friend
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+When Moriko enters, draw a card.
+{1}{U}: Wizard
+You may discard a card. If you do, draw two cards.
+{3}{B}: Horror
+Target creature gets -X/-X until end of turn, where X is the number of cards in your hand.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+When Moriko enters, draw a card.
+{1}{U}: Wizard
+You may discard a card. If you do, draw two cards.
+{3}{B}: Horror
+Target creature gets -X/-X until end of turn, where X is the number of cards in your hand. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+When Moriko enters, draw a card.
+{1}{U}: Wizard
+You may discard a card. If you do, draw two cards.
+{3}{B}: Horror
+Target creature gets -X/-X until end of turn, where X is the number of cards in your hand.
+
+---
+
+
+Tsukiko, Star of the Class
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Prowess
+{1}{W}: Wizard
+Tsukiko gains “Whenever you cast a noncreature spell, you gain 1 life.”
+{2}{U}: Elemental
+Tsukiko gains “Noncreature spells you cast cost one mana of any color less to cast.”
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Prowess
+{1}{W}: Wizard
+Tsukiko gains “Whenever you cast a noncreature spell, you gain 1 life.”
+{2}{U}: Elemental
+Tsukiko gains “Noncreature spells you cast cost one mana of any color less to cast.” => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Prowess
+{1}{W}: Wizard
+Tsukiko gains “Whenever you cast a noncreature spell, you gain 1 life.”
+{2}{U}: Elemental
+Tsukiko gains “Noncreature spells you cast cost one mana of any color less to cast.”
+
+---
+
+
+Aimi, Top Cut
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flash
+When Aimi enters, you may return target creature you don't control to its owner's hand.
+{3}{R}: Student
+Aimi gains “Whenever an opponent casts their first spell each turn, Aimi deals 2 damage to that player.”
+{1}{G}: Assassin
+Put a deathtouch counter and first strike counter on Aimi.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flash
+When Aimi enters, you may return target creature you don't control to its owner's hand.
+{3}{R}: Student
+Aimi gains “Whenever an opponent casts their first spell each turn, Aimi deals 2 damage to that player.”
+{1}{G}: Assassin
+Put a deathtouch counter and first strike counter on Aimi. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flash
+When Aimi enters, you may return target creature you don't control to its owner's hand.
+{3}{R}: Student
+Aimi gains “Whenever an opponent casts their first spell each turn, Aimi deals 2 damage to that player.”
+{1}{G}: Assassin
+Put a deathtouch counter and first strike counter on Aimi.
+
+---
+
+
+Takara, Scarred by Fate
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flying
+{1}{B}: Survivor
+Return target non-Angel creature card with mana value 3 or less from your graveyard to the battlefield.
+{3}{R}: Horror
+Creatures you control get +2/+0 until end of turn.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flying
+{1}{B}: Survivor
+Return target non-Angel creature card with mana value 3 or less from your graveyard to the battlefield.
+{3}{R}: Horror
+Creatures you control get +2/+0 until end of turn. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flying
+{1}{B}: Survivor
+Return target non-Angel creature card with mana value 3 or less from your graveyard to the battlefield.
+{3}{R}: Horror
+Creatures you control get +2/+0 until end of turn.
+
+---
+
+
+Akio, Always Watchful
+
+Castaway of a Broken Timeline
+rules_text:  => [+1]: Draw a card, then put a card from your hand on the bottom of your library.
+[-2]: Exile up to one target nonland permanent and put two time counters on it. If it doesn't have suspend, it gains suspend.
+[-8]: Take an extra turn after this one. [b][Phase out all nonland permanents you don't control until your next turn.][/b]
+Flash technique {2}{W}{U}{B}
+
+Traveller from Another Sky
+rules_text:  => [+1]: You may sacrifice an artifact. If you do, draw a card. Otherwise, create a Treasure token.
+[-3]: [b][Destroy target nonbasic permanent.] [/b]That permanent's controller draws a card.
+[-6]: Each opponent sacrifices six artifacts. Repeat this process for battles, creatures, enchantments, lands, and planeswalkers.
+Flash technique {1}{B}{R}{G} [i](You may cast this as an instant spell with only the text in square brackets for its technique cost.)[/i]
+
+The Phantom Bandit
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flash
+Deathtouch
+{2}{G}: Rogue
+Mill four cards. You may return a permanent card milled this way to your hand.
+{5}{W}: Horror
+Return target creature card from your graveyard to the battlefield.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flash
+Deathtouch
+{2}{G}: Rogue
+Mill four cards. You may return a permanent card milled this way to your hand.
+{5}{W}: Horror
+Return target creature card from your graveyard to the battlefield. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Flash
+Deathtouch
+{2}{G}: Rogue
+Mill four cards. You may return a permanent card milled this way to your hand.
+{5}{W}: Horror
+Return target creature card from your graveyard to the battlefield.
+
+---
+
+
+Chinatsu, Striving for Perfection
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Spells you cast that target creatures you control cost {2} less to cast.
+{1}{W}: Mystic
+Chinatsu gains “Spells your opponents cast that target creatures you control cost {2} more to cast.”
+{4}{R}: Wizard
+Exile the top five cards of your library. Until the end of your next turn, you may play those cards.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Spells you cast that target creatures you control cost {2} less to cast.
+{1}{W}: Mystic
+Chinatsu gains “Spells your opponents cast that target creatures you control cost {2} more to cast.”
+{4}{R}: Wizard
+Exile the top five cards of your library. Until the end of your next turn, you may play those cards. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Spells you cast that target creatures you control cost {2} less to cast.
+{1}{W}: Mystic
+Chinatsu gains “Spells your opponents cast that target creatures you control cost {2} more to cast.”
+{4}{R}: Wizard
+Exile the top five cards of your library. Until the end of your next turn, you may play those cards.
+
+---
+
+
+Satomi, Platoon Leader
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Whenever Satomi attacks, you may sacrifice an artifact or land. If you do, draw a card.
+{1}{G}: Soldier
+Satomi gains “You may play an additional land on each of your turns.”
+{2}{B}: Rabbit
+Satomi gains “You may play lands from your graveyard.”
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Whenever Satomi attacks, you may sacrifice an artifact or land. If you do, draw a card.
+{1}{G}: Soldier
+Satomi gains “You may play an additional land on each of your turns.”
+{2}{B}: Rabbit
+Satomi gains “You may play lands from your graveyard.” => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Whenever Satomi attacks, you may sacrifice an artifact or land. If you do, draw a card.
+{1}{G}: Soldier
+Satomi gains “You may play an additional land on each of your turns.”
+{2}{B}: Rabbit
+Satomi gains “You may play lands from your graveyard.”
+
+---
+
+
+Itami, Always Aspiring
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Whenever Itami deals combat damage to a player, draw a card.
+{1}{W}: Wizard
+Put a flying counter and a first strike counter on Itami.
+{3}{B}: Shade
+Itami gains “Discard a card: Put a +1/+1 counter on Itami. She gains hexproof until end of turn.”
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Whenever Itami deals combat damage to a player, draw a card.
+{1}{W}: Wizard
+Put a flying counter and a first strike counter on Itami.
+{3}{B}: Shade
+Itami gains “Discard a card: Put a +1/+1 counter on Itami. She gains hexproof until end of turn.” => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Whenever Itami deals combat damage to a player, draw a card.
+{1}{W}: Wizard
+Put a flying counter and a first strike counter on Itami.
+{3}{B}: Shade
+Itami gains “Discard a card: Put a +1/+1 counter on Itami. She gains hexproof until end of turn.”
+
+---
+
+
+Akio, Eyes of the Platoon
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Vigilance
+Whenever another creature you control enters, scry 1.
+{1}{U}: Soldier
+Akio gains “Whenever you scry, put that many +1/+1 counters on Akio.”
+{5}{G}: Wolf
+Reveal the top five cards of your library. Put any number of creature cards revealed this way onto the battlefield and the rest on the bottom of your library in any order.
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Vigilance
+Whenever another creature you control enters, scry 1.
+{1}{U}: Soldier
+Akio gains “Whenever you scry, put that many +1/+1 counters on Akio.”
+{5}{G}: Wolf
+Reveal the top five cards of your library. Put any number of creature cards revealed this way onto the battlefield and the rest on the bottom of your library in any order. => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+Vigilance
+Whenever another creature you control enters, scry 1.
+{1}{U}: Soldier
+Akio gains “Whenever you scry, put that many +1/+1 counters on Akio.”
+{5}{G}: Wolf
+Reveal the top five cards of your library. Put any number of creature cards revealed this way onto the battlefield and the rest on the bottom of your library in any order.
+
+---
+
+
+Enigmatic Transfer Student
+rules_text:  => [+2]: Exile up to one target nonplaneswalker permanent you control, then return it to the battlefield.
+[-1]: Draw a card. When you do, tap up to one target permanent for each card you've drawn this turn. 
+[-X]: [b][Search your library for a nonland card with mana value X or less, exile that card, then shuffle. You may cast that card without paying its mana cost.] [/b]
+Technique {X}{G}{W}{U}
+
+New Wolf in Town
+rules_text:  => Whenever an opponent sacrifices a permanent during another player's turn, that player discards a card. Put a loyalty counter on New Wolf in Town.
+[+2]: New Wolf in Town deals 3 damage to each opponent. Draw a card.
+[-4]: [b][Each player chooses up to two creatures they control, then sacrifices the rest.][/b]
+Technique {1}{B}{R}
+
+Gap-Year Graduate
+rules_text:  => [+1]: Add {G}{U}{R}.
+[-3]: [b][Choose two target creatures controlled by different players. Return one of them to its owner's hand and that creature deals damage equal to its power to the other creature.][/b]
+[-7]: You get an emblem with “Whenever a creature enters, this emblem deals 3 damage to each opponent.”
+Flash technique {G}{U}{R} [i](You may cast this as an instant spell with only the text in square brackets for its technique cost.)[/i]
+
+The Second Best
+
+Rainbow's End
+
+Feline Personal Assistant Unit
+
+Hotaru, Ever-Ignited
+
+Herald of the Painted Sky
+
+The Brightest Star, Miki
+
+Ginjiro, Spoiled Upstart
+
+Yua, Logistics Commando
+
+The Entombed Tentagoyf
+
+Miss Sanrin, Home Room
+
+Jaksa, Alone but Listening
+rules_text:  => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+You may look at the top card of your library any time.
+You may play lands from the top of your library.
+{2}: Warlock
+Jaksa gains “You may cast spells from the top of your library if that card doesn't share a card type with the resulting spell.”
+{4}: Knight
+Jaksa gains “Whenever you cast a spell from anywhere other than your hand, create a 3/3 colorless Homunculus creature token.”
+
+---
+
+special_text: Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+You may look at the top card of your library any time.
+You may play lands from the top of your library.
+{2}: Warlock
+Jaksa gains “You may cast spells from the top of your library if that card doesn't share a card type with the resulting spell.”
+{4}: Knight
+Jaksa gains “Whenever you cast a spell from anywhere other than your hand, create a 3/3 colorless Homunculus creature token.” => Transcend [i](Activate as a sorcery to gain the next type and a +1/+1 counter.)[/i]
+You may look at the top card of your library any time.
+You may play lands from the top of your library.
+{2}: Warlock
+Jaksa gains “You may cast spells from the top of your library if that card doesn't share a card type with the resulting spell.”
+{4}: Knight
+Jaksa gains “Whenever you cast a spell from anywhere other than your hand, create a 3/3 colorless Homunculus creature token.”
+
+---
+
+
+Sanrin, Tenured and Here
+
+Precursor of Light
+rules_text: This card is all colors.
+Flying, trample
+When Precursor of Light enters, destroy target permanent. You gain life equal to 8 minus that permanent's mana value. [i](If its mana value is 8 or higher, you don't gain life.)[/i] => Precursor of Light is all colors.
+Flying, trample
+When Precursor of Light enters, destroy target permanent. You gain life equal to 8 minus that permanent's mana value. [i](If its mana value is 8 or higher, you don't gain life.)[/i]
+
+Horror
+
+Student
+
+Treasure
+
+Student
+
+Horror
+
+Fish Horror
+
+Homunculus
+
+Everywhere
+
+Demon
+
+Dinosaur
+
+Bird
+
+
+VERSION 2 CHANGELOG
 ====================
 
 
