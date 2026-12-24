@@ -642,7 +642,7 @@
             "color": "B",
             "rarity": "common",
             "type": "Sorcery",
-            "number": 114,
+            "number": 115,
             "color_identity": "B",
             "cost": "{1}{B}",
             "rules_text": "Return target creature card with mana value [b][3][/b] or less from your graveyard to the battlefield.\nImpose {X}{X}{B} [i](You may cast this card from your graveyard for its impose cost, replacing all the numbers in brackets with X. Then exile it.)[/i]",
@@ -4670,11 +4670,11 @@
             "notes": "!tag Hudrain\n!tag Vice"
         },
         {
-            "card_name": "Reveaing Amalgam",
+            "card_name": "Reaving Amalgam",
             "color": "B",
             "rarity": "rare",
             "type": "Creature \u2014 Zombie",
-            "number": 115,
+            "number": 114,
             "color_identity": "B",
             "cost": "{1}{B}",
             "rules_text": "Exaptation [i](Whenever another creature you control enters or dies, if that creature's power is greater than this creature's, put a +1/+1 counter on this creature.)[/i]\nSacrifice another creature: This creature gains your choice of menace, deathtouch, lifelink, or haste until end of turn.",
@@ -6222,7 +6222,7 @@
             "number": 108,
             "color_identity": "B",
             "cost": "{4}{B}{B}{B}{B}",
-            "rules_text": "Ward\u2014Discard two cards.\nWhenever this creature enters or attacks, this creature becomes prepared unless target nonland permanent's controller sacrifices it and pays 3 life. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]",
+            "rules_text": "Ward\u2014Discard two cards.\nWhenever this creature enters or attacks, it becomes prepared unless target nonland permanent's controller sacrifices it and pays 3 life. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]",
             "flavor_text": "[i][/i]",
             "pt": "9/7",
             "special_text": "",
@@ -6704,5 +6704,5 @@
             "notes": "!tag Hudrain"
         }
     ],
-    "version": 4
+    "version": 5
 }

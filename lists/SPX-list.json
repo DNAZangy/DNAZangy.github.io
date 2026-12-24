@@ -65,7 +65,7 @@
     },
     {
         "card_name": "Auric Infusion",
-        "number": 118,
+        "number": 119,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -105,7 +105,7 @@
     },
     {
         "card_name": "Geomantic Overhaul",
-        "number": 133,
+        "number": 134,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -185,7 +185,7 @@
     },
     {
         "card_name": "Autarcha Mythbreaker",
-        "number": 119,
+        "number": 120,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -225,7 +225,7 @@
     },
     {
         "card_name": "Cast into Nowhere",
-        "number": 123,
+        "number": 124,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -265,7 +265,7 @@
     },
     {
         "card_name": "Corruption Screecher",
-        "number": 126,
+        "number": 127,
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
@@ -305,7 +305,7 @@
     },
     {
         "card_name": "Emergent Pyromancy",
-        "number": 130,
+        "number": 131,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -345,7 +345,7 @@
     },
     {
         "card_name": "Mutiplying Misfortunes",
-        "number": 137,
+        "number": 138,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -465,7 +465,7 @@
     },
     {
         "card_name": "Bloodshot Beholder",
-        "number": 120,
+        "number": 121,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -505,7 +505,7 @@
     },
     {
         "card_name": "Caustic Bubble",
-        "number": 124,
+        "number": 125,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -545,7 +545,7 @@
     },
     {
         "card_name": "Cinderspittle",
-        "number": 125,
+        "number": 126,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -585,7 +585,7 @@
     },
     {
         "card_name": "Cursed Athame",
-        "number": 127,
+        "number": 128,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -625,7 +625,7 @@
     },
     {
         "card_name": "Disgraced Scitoran",
-        "number": 129,
+        "number": 130,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -665,7 +665,7 @@
     },
     {
         "card_name": "Irrepressible Instinct",
-        "number": 135,
+        "number": 136,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -705,7 +705,7 @@
     },
     {
         "card_name": "Parvin Familiar",
-        "number": 138,
+        "number": 139,
         "shape": "adventure",
         "set": "SPX",
         "rotated": false,
@@ -745,7 +745,7 @@
     },
     {
         "card_name": "Riddle Gnawer",
-        "number": 140,
+        "number": 141,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -785,7 +785,7 @@
     },
     {
         "card_name": "Shard of the Suncore",
-        "number": 143,
+        "number": 144,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -984,12 +984,12 @@
         "position": "20"
     },
     {
-        "card_name": "Bolt from the Blue",
-        "number": 121,
-        "shape": "normal",
+        "card_name": "Artiste Mage",
+        "number": 118,
+        "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": "21"
+        "position": "246"
     },
     {
         "card_name": "Caravan Sage",
@@ -1024,12 +1024,12 @@
         "position": "39"
     },
     {
-        "card_name": "Cascading Thoughts",
+        "card_name": "Bolt from the Blue",
         "number": 122,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "12"
+        "position": "21"
     },
     {
         "card_name": "Devious Tremorlisk",
@@ -1064,12 +1064,12 @@
         "position": "54"
     },
     {
-        "card_name": "Desert Packmaster",
-        "number": 128,
+        "card_name": "Cascading Thoughts",
+        "number": 123,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "55"
+        "position": "12"
     },
     {
         "card_name": "Instinctual Strike",
@@ -1104,12 +1104,12 @@
         "position": "30"
     },
     {
-        "card_name": "Erratic Understudy",
-        "number": 131,
-        "shape": "adventure",
+        "card_name": "Desert Packmaster",
+        "number": 129,
+        "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "248"
+        "position": "55"
     },
     {
         "card_name": "March to Paradise",
@@ -1144,12 +1144,12 @@
         "position": "3"
     },
     {
-        "card_name": "Fervent Outcast",
+        "card_name": "Erratic Understudy",
         "number": 132,
-        "shape": "normal",
+        "shape": "adventure",
         "set": "SPX",
         "rotated": false,
-        "position": "36"
+        "position": "248"
     },
     {
         "card_name": "Offcut of Derukoskai",
@@ -1160,7 +1160,7 @@
         "position": "56"
     },
     {
-        "card_name": "Expedition Champion",
+        "card_name": "Expedition Chaperone",
         "number": 14,
         "shape": "normal",
         "set": "SPX",
@@ -1184,12 +1184,12 @@
         "position": "44"
     },
     {
-        "card_name": "Impulsive Twitcher",
-        "number": 134,
+        "card_name": "Fervent Outcast",
+        "number": 133,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "31"
+        "position": "36"
     },
     {
         "card_name": "Reclaimer's Revenge",
@@ -1224,12 +1224,12 @@
         "position": "50"
     },
     {
-        "card_name": "Manifested Bugbear",
-        "number": 136,
+        "card_name": "Impulsive Twitcher",
+        "number": 135,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "51"
+        "position": "31"
     },
     {
         "card_name": "Resolute Spellbreaker",
@@ -1264,12 +1264,12 @@
         "position": "242"
     },
     {
-        "card_name": "Rapid Burnout",
-        "number": 139,
+        "card_name": "Manifested Bugbear",
+        "number": 137,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "4"
+        "position": "51"
     },
     {
         "card_name": "Sensate Ceremony",
@@ -1304,12 +1304,12 @@
         "position": "247"
     },
     {
-        "card_name": "Sanguine Temper",
-        "number": 141,
+        "card_name": "Rapid Burnout",
+        "number": 140,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "8"
+        "position": "4"
     },
     {
         "card_name": "Tender of the Spiral",
@@ -1344,12 +1344,12 @@
         "position": "35"
     },
     {
-        "card_name": "Scitoran Overseer",
+        "card_name": "Sanguine Temper",
         "number": 142,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "40"
+        "position": "8"
     },
     {
         "card_name": "Utopist Guide",
@@ -1384,12 +1384,12 @@
         "position": "15"
     },
     {
-        "card_name": "Spectacle Mage",
-        "number": 144,
-        "shape": "adventure",
+        "card_name": "Scitoran Overseer",
+        "number": 143,
+        "shape": "normal",
         "set": "SPX",
         "rotated": false,
-        "position": "246"
+        "position": "40"
     },
     {
         "card_name": "Vivarium Tracker",
@@ -1681,7 +1681,7 @@
         "position": "101"
     },
     {
-        "card_name": "Instrusive Insight",
+        "card_name": "Intrusive Insight",
         "number": 224,
         "shape": "normal",
         "set": "SPX",
@@ -1755,14 +1755,14 @@
     {
         "card_name": "Actions Reflect Thought",
         "number": 277,
-        "shape": "normal",
+        "shape": "transform double faced",
         "set": "SPX",
         "rotated": false,
         "position": "262"
     },
     {
         "card_name": "Memory Rots the Truth",
-        "number": 280,
+        "number": 279,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -1770,7 +1770,7 @@
     },
     {
         "card_name": "Following Ruin's Wake",
-        "number": 282,
+        "number": 281,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -1778,7 +1778,7 @@
     },
     {
         "card_name": "Violence Not as a Means",
-        "number": 284,
+        "number": 283,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -1786,7 +1786,7 @@
     },
     {
         "card_name": "Peel the Empty Shell",
-        "number": 286,
+        "number": 285,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -1802,7 +1802,7 @@
     },
     {
         "card_name": "One is a Harmony",
-        "number": 281,
+        "number": 280,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -1810,7 +1810,7 @@
     },
     {
         "card_name": "Words Carved by Swords",
-        "number": 283,
+        "number": 282,
         "shape": "battle split",
         "set": "SPX",
         "rotated": true,
@@ -1818,7 +1818,7 @@
     },
     {
         "card_name": "Whispers Reverberating",
-        "number": 285,
+        "number": 284,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -1826,31 +1826,11 @@
     },
     {
         "card_name": "Spoken Without Meaning",
-        "number": 287,
+        "number": 286,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
         "position": "61"
-    },
-    {
-        "card_name": "Wistful Sphinx",
-        "number": 279,
-        "shape": "normal",
-        "set": "SPX",
-        "rotated": false,
-        "position": "263"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
-    },
-    {
-        "card_name": "e"
     },
     {
         "card_name": "er"
@@ -2069,7 +2049,7 @@
     },
     {
         "card_name": "Life Flashes, Death Lingers",
-        "number": 288,
+        "number": 287,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2077,7 +2057,7 @@
     },
     {
         "card_name": "Right Moment Never Comes",
-        "number": 290,
+        "number": 289,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2101,7 +2081,7 @@
     },
     {
         "card_name": "Choices Splitting Timelines",
-        "number": 296,
+        "number": 295,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2109,7 +2089,7 @@
     },
     {
         "card_name": "Souls Trained like Muscles",
-        "number": 289,
+        "number": 288,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2117,7 +2097,7 @@
     },
     {
         "card_name": "The Self Made from Parts",
-        "number": 291,
+        "number": 290,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2125,7 +2105,7 @@
     },
     {
         "card_name": "Limits of the Umwelt",
-        "number": 292,
+        "number": 291,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2133,7 +2113,7 @@
     },
     {
         "card_name": "Relentless March of Time",
-        "number": 294,
+        "number": 293,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2141,7 +2121,7 @@
     },
     {
         "card_name": "Details Blurred by Dreams",
-        "number": 297,
+        "number": 296,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2155,7 +2135,7 @@
     },
     {
         "card_name": "Pet of Vagabond",
-        "number": 293,
+        "number": 292,
         "shape": "planeswalker",
         "set": "SPX",
         "rotated": false,
@@ -2163,7 +2143,7 @@
     },
     {
         "card_name": "Tome of Unwritten Rules",
-        "number": 295,
+        "number": 294,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2197,7 +2177,7 @@
     },
     {
         "card_name": "Synthesis",
-        "number": 298,
+        "number": 297,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2497,7 +2477,7 @@
     },
     {
         "card_name": "Ecosystem Acts as One",
-        "number": 299,
+        "number": 298,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2505,7 +2485,7 @@
     },
     {
         "card_name": "Nature Wrought by Nuture",
-        "number": 300,
+        "number": 299,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,
@@ -2513,7 +2493,7 @@
     },
     {
         "card_name": "Vibrance Leached onto Sand",
-        "number": 301,
+        "number": 300,
         "shape": "normal",
         "set": "SPX",
         "rotated": false,

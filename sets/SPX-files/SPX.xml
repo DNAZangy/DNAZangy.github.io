@@ -5,12 +5,12 @@
 			<name>SPX</name>
 			<longname>Splendor of Excelsior</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-09-22</releasedate>
+			<releasedate>2026-12-24</releasedate>
 		</set>
 	</sets>
 	<cards>
 		<card>
-			<name>Expedition Champion</name>
+			<name>Expedition Chaperone</name>
 			<text>Vigilance
 When this creature enters, choose one —
 • Put a +1/+1 counter on each other creature you control.
@@ -90,7 +90,7 @@ When this creature dies, choose one —
 			<name>Rapid Burnout</name>
 			<text>As an additional cost to cast this spell, you may sacrifice a creature.
 This spell deals 3 damage to any target. If you sacrificed a creature to cast this spell, this spell deals damage equal to the sacrificed creature&apos;s power instead.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/4.png" num="139">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/4.png" num="140">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -163,7 +163,7 @@ Plainscycling {2} ({2}, Discard this card: Search your library for a Plains card
 			<text>Choose one —
 • Target creature gets +4/+2 and gains trample until end of turn.
 • Destroy target artifact. If a token was destroyed this way, create a Treasure token.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/8.png" num="141">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/8.png" num="142">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -232,7 +232,7 @@ If enchanted land would be destroyed, instead sacrifice this Aura and that land 
 			<text>As an additional cost to cast this spell, discard a card.
 Create a Thesis token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)
 Draw a card.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/12.png" num="122">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/12.png" num="123">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -391,7 +391,7 @@ Islandcycling {2} ({2}, Discard this card: Search your library for an Island car
 			<name>Bolt from the Blue</name>
 			<text>This spell deals 2 damage to any target. If this spell was a miracle, it deals 4 damage to that target instead.
 Miracle {2}{R} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/21.png" num="121">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/21.png" num="122">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -569,7 +569,7 @@ Miracle {3}{B} (You may cast this card for its miracle cost when you draw it if 
 			<name>Impulsive Twitcher</name>
 			<text>Menace, reach
 This creature gets +1/+0 as long as you&apos;ve cast a noncreature spell this turn.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/31.png" num="134">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/31.png" num="135">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -660,7 +660,7 @@ Enchanted creature gets +2/+2.</text>
 			<name>Fervent Outcast</name>
 			<text>Reach
 Whenever an artifact you control enters, this creature deals 1 damage to each opponent.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/36.png" num="132">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/36.png" num="133">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -729,7 +729,7 @@ Whenever an artifact you control enters, this creature deals 1 damage to each op
 			<text>Flying
 When this creature enters, create two Treasure tokens. (They&apos;re artifacts with &quot;{T}, Sacrifice this token: Add one mana of any color.&quot;)
 Mountaincycling {2} ({2}, Discard this card: Search your library for a Mountain card, reveal it, put it into your hand, then shuffle.)</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/40.png" num="142">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/40.png" num="143">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -867,7 +867,7 @@ Enchanted creature gets +2/+0.</text>
 		</card>
 		<card>
 			<name>Rehabilitation Vault</name>
-			<text>Ward {2} (Whenever this permanent becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
+			<text>Ward {2} (Whenever this artifact becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)
 When this artifact enters, exile target creature or enchantment an opponent controls until this artifact leaves the battlefield.</text>
 			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/48.png" num="28">SPX</set>
 			<prop>
@@ -919,7 +919,7 @@ Flashback {3}{B} (You may cast this card from your graveyard for its flashback c
 		<card>
 			<name>Manifested Bugbear</name>
 			<text>{T}: Add {R}. When this mana is spent to cast a noncreature spell, this creature deals 1 damage to each opponent.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/51.png" num="136">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/51.png" num="137">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -989,7 +989,7 @@ Miracle {2}{B} (You may cast this card for its miracle cost when you draw it if 
 			<name>Desert Packmaster</name>
 			<text>Trample
 {1}, Sacrifice another permanent: Put a +1/+1 counter on this creature.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/55.png" num="128">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/55.png" num="129">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1026,24 +1026,24 @@ Ward {1} (Whenever this creature becomes the target of a spell or ability an opp
 			<text>Lifelink
 If you would gain life, you instead gain 1 life that many times.
 {3}{W}: Create a 1/1 black Snake creature token. It can&apos;t block this turn.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/57.png" num="288">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/57.png" num="287">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Riddle Creature — Elemental</type>
 				<maintype>Creature</maintype>
-				<manacost>WB</manacost>
-				<cmc>2</cmc>
+				<manacost>1WB</manacost>
+				<cmc>3</cmc>
 				<colors>WB</colors>
 				<coloridentity>WB</coloridentity>
-				<pt>3/2</pt>
+				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
 		</card>
 		<card>
 			<name>Masks on Blank Canvas</name>
 			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
-Boast — {T}: Create a 3/3 blue Elemental creature token. Draw a card. (Activate only if this creature attacked this turn and only once each turn.)</text>
+Boast — {T}: Draw a card. (Activate only if this creature attacked this turn and only once each turn.)</text>
 			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/58.png" num="278">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -1062,7 +1062,7 @@ Boast — {T}: Create a 3/3 blue Elemental creature token. Draw a card. (Activat
 			<name>Whispers Reverberating</name>
 			<text>Double strike, menace, trample
 Other creatures you control have haste.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/59.png" num="285">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/59.png" num="284">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1080,7 +1080,7 @@ Other creatures you control have haste.</text>
 			<name>Violence Not as a Means</name>
 			<text>Reach, trample, haste
 At the beginning of your second main phase, this creature gets +3/+4 until end of turn.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/60.png" num="284">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/60.png" num="283">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1098,7 +1098,7 @@ At the beginning of your second main phase, this creature gets +3/+4 until end o
 			<name>Spoken Without Meaning</name>
 			<text>Lifelink
 Whenever this creature attacks or blocks, it gets -X/+X until end of turn, where X is its power.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/61.png" num="287">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/61.png" num="286">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1115,9 +1115,9 @@ Whenever this creature attacks or blocks, it gets -X/+X until end of turn, where
 		<card>
 			<name>Right Moment Never Comes</name>
 			<text>Choose one — 
-• Counter target spell. This spell deals 3 damage to that spell&apos;s controller.
+• Counter target spell. Right Moment Never Comes deals 3 damage to that spell&apos;s controller.
 • Draw two cards, then discard a card.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/62.png" num="290">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/62.png" num="289">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1134,7 +1134,7 @@ Whenever this creature attacks or blocks, it gets -X/+X until end of turn, where
 			<name>Memory Rots the Truth</name>
 			<text>This creature&apos;s power is equal to the number of card types among cards in your graveyard and its toughness is equal to that number plus 1.
 At the beginning of your end step, you may exile a card from your graveyard. If you do, you may put a card you own from outside the game that doesn&apos;t share a type with that card into your graveyard.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/63.png" num="280">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/63.png" num="279">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1152,7 +1152,7 @@ At the beginning of your end step, you may exile a card from your graveyard. If 
 			<name>Following Ruin&apos;s Wake</name>
 			<text>Other attacking creatures you control get -2/-0.
 Whenever this creature attacks, other creatures you control gain double strike until end of turn.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/64.png" num="282">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/64.png" num="281">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1207,7 +1207,7 @@ Exile this card.</text>
 			<text>Choose one —
 • Put five +1/+1 counters on target creature, then destroy it.
 • Put five loyalty counters on target planeswalker, then destroy it.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/67.png" num="292">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/67.png" num="291">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1225,7 +1225,7 @@ Exile this card.</text>
 			<text>Flying
 Spells you cast cost {1} less to cast.
 The first spell you cast from your hand during each of your turns has storm. (When you cast that spell, copy it for each spell cast before it this turn. You may choose new targets for the copies.)</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/68.png" num="298">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/68.png" num="297">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1243,7 +1243,7 @@ The first spell you cast from your hand during each of your turns has storm. (Wh
 			<name>Observed Only in Death</name>
 			<text>Deathtouch
 Whenever this creature deals combat damage, mill three cards.
-{2}{B}, Discard this creature: Target creature gets -3/-3 until end of turn.</text>
+{2}{B}, Discard this card: Target creature gets -3/-3 until end of turn.</text>
 			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/69.png" num="274">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -1279,7 +1279,7 @@ When this creature enters, create two 1/1 colorless Scout artifact creature toke
 		<card>
 			<name>Details Blurred by Dreams</name>
 			<text>Draw two cards. At the beginning of the next end step, put three cards from your hand on top of your library in any order.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/71.png" num="297">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/71.png" num="296">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1295,7 +1295,7 @@ When this creature enters, create two 1/1 colorless Scout artifact creature toke
 		<card>
 			<name>One is a Harmony</name>
 			<text>Slivers you control get +1/+1, have menace, and have &quot;Whenever this creature deals combat damage to a player, that player discards a card and you draw a card.&quot;</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/72.png" num="281">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/72.png" num="280">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1314,7 +1314,7 @@ When this creature enters, create two 1/1 colorless Scout artifact creature toke
 			<text>(As this enters, choose an opponent to protect it. You can attack it. Creatures attacking it alone have flying.)
 Prevent all damage that would be dealt to this Enigma.
 When this Enigma enters or is defeated, return up to one target creature card from your graveyard to the battlefield with a menace counter on it.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/73.png" num="283">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/73.png" num="282">SPX</set>
 			<prop>
 				<layout>battle</layout>
 				<side>front</side>
@@ -1332,7 +1332,7 @@ When this Enigma enters or is defeated, return up to one target creature card fr
 			<name>Tome of Unwritten Rules</name>
 			<text>Whenever a creature you control enters, put a +1/+1 counter on that creature and a +1/+1 counter on this Book.
 When this Book leaves the battlefield, put its counters on target creature you control.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/74.png" num="295">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/74.png" num="294">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1351,7 +1351,7 @@ When this Book leaves the battlefield, put its counters on target creature you c
 • Create a Force of Savagery token. (It&apos;s a {2}{G} 8/0 Elemental creature with trample.)
 • Exile target nonland permanent with mana value 4 or greater.
 • Double the number of each kind of counter on target permanent.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/75.png" num="286">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/75.png" num="285">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1368,7 +1368,7 @@ When this Book leaves the battlefield, put its counters on target creature you c
 			<name>Souls Trained like Muscles</name>
 			<text>Delve (Each card you exile from your graveyard while casting this spell pays for {1}.)
 At the beginning of your upkeep, each opponent loses X life and you gain X life, where X is 1 plus the number of cards exiled with this enchantment.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/76.png" num="289">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/76.png" num="288">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1385,7 +1385,7 @@ At the beginning of your upkeep, each opponent loses X life and you gain X life,
 			<name>The Self Made from Parts</name>
 			<text>Draw three cards.
 If you control another spell, draw a card. Otherwise, discard a card.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/77.png" num="291">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/77.png" num="290">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1402,7 +1402,7 @@ If you control another spell, draw a card. Otherwise, discard a card.</text>
 			<name>Relentless March of Time</name>
 			<text>This creature has first strike as long as it&apos;s attacking.
 Whenever this creature attacks, create a 1/1 white Advisor creature token. If this is the second time this ability has resolved this turn, create a 4/4 red Elemental creature token with flying instead. Tokens created this way enter tapped and attacking.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/78.png" num="294">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/78.png" num="293">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1419,10 +1419,10 @@ Whenever this creature attacks, create a 1/1 white Advisor creature token. If th
 		<card>
 			<name>Choices Splitting Timelines</name>
 			<text>Flash
-Whenever you cast this spell, counter it. When you do, counter up to one target spell.
+When you cast this spell, counter it. When you do, counter up to one target spell.
 Flying
 When this creature enters, if you cast it, return target permanent card from your graveyard to your hand.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/79.png" num="296">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/79.png" num="295">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1457,7 +1457,7 @@ At the beginning of your upkeep, if you control no permanents other than Antithe
 			<text>{T}: Add {C}.
 {1}, {T}: Add one mana of any color.
 Whenever this land deals combat damage to a noncreature, draw a card, then you may put a land card from your hand onto the battlefield tapped.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/81.png" num="299">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/81.png" num="298">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1471,7 +1471,7 @@ Whenever this land deals combat damage to a noncreature, draw a card, then you m
 		<card>
 			<name>Vibrance Leached onto Sand</name>
 			<text>{T}: Add {C}. Until end of turn, this land gains &quot;{2}, {T}: Create a 0/0 colorless Construct artifact creature token with ‘This token gets +1/+1 for each artifact you control.&apos; It can&apos;t block this turn.&quot;</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/82.png" num="301">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/82.png" num="300">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1487,7 +1487,7 @@ Whenever this land deals combat damage to a noncreature, draw a card, then you m
 			<text>When this land enters tapped, put a utopia counter on it.
 {T}: Add {C}.
 {T}: Add one mana of any color. You gain 1 life. Activate only if this land has one or more counters on it.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/83.png" num="300">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/83.png" num="299">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -1785,8 +1785,8 @@ When this creature enters, exile up to one target nonland, non-Advisor permanent
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Instrusive Insight</name>
-			<text>Create a tapped Thesis token. If this spell was a miracle, create two of those tokens instead. (Theses are artifacts with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)
+			<name>Intrusive Insight</name>
+			<text>Create a Thesis token. If this spell was a miracle, create two of those tokens instead. (Theses are artifacts with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)
 Miracle {1}{UB}{UB} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/102.png" num="224">SPX</set>
 			<prop>
@@ -1820,7 +1820,7 @@ Flashback—Exile two black and/or red cards from your graveyard. (You may cast 
 		</card>
 		<card>
 			<name>Neglected Creeper</name>
-			<text>This spell can&apos;t be countered
+			<text>This spell can&apos;t be countered.
 Trample
 Ward {3} (Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)
 This creature enters with twice X +1/+1 counters on it.</text>
@@ -2078,8 +2078,7 @@ Whenever this creature attacks, you may tap two untapped artifacts you control. 
 		</card>
 		<card>
 			<name>Imposing Precedent</name>
-			<text>Flash
-Flying
+			<text>Flying
 As Imposing Precedent enters, choose a card name.
 Spells with the chosen name cost {3} more to cast and spells prepared with permanents with the chosen name cost {3} more to cast.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/118.png" num="245">SPX</set>
@@ -2110,7 +2109,7 @@ Spells with the chosen name cost {3} more to cast and spells prepared with perma
 		</card>
 		<card>
 			<name>Shape the Biosphere</name>
-			<text>Create two 1/1 blue Shapeshifter creature tokens with changeling. (This card is every creature type.)</text>
+			<text>Create two 1/1 blue Shapeshifter creature tokens with changeling. (They have every creature type.)</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/120.png" num="1">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -2215,7 +2214,7 @@ When this creature enters, exile target nonland permanent you don&apos;t control
 			<name>Caustic Bubble</name>
 			<text>This spell deals 1 damage to each creature, planeswalker, and battle. If this spell was a miracle, it deals 2 damage to each creature, planeswalker, and battle instead.
 Miracle {1}{R} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/126.png" num="124">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/126.png" num="125">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2305,7 +2304,7 @@ At the beginning of your end step, you may return target creature card with mana
 			<name>Cinderspittle</name>
 			<text>Haste
 When this creature dies, you may discard a card. If you do, create a Thesis token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/131.png" num="125">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/131.png" num="126">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2359,7 +2358,7 @@ Flashback—{4}{B}, Sacrifice a creature. (You may cast this card from your grav
 			<text>Equipped creature has prowess and haste. (Whenever you cast a noncreature spell, it gets +1/+1 until end of turn.)
 Equip—Exile two noncreature cards from your graveyard.
 Equip {2}</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/134.png" num="127">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/134.png" num="128">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2374,15 +2373,15 @@ Equip {2}</text>
 		</card>
 		<card>
 			<name>Null Hypothesis</name>
-			<text>Exile target artifact, creature, or planeswalker. Its controller creates a Thesis token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)</text>
+			<text>Exile target artifact, creature, or planeswalker. Its controller creates a tapped Thesis token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/135.png" num="21">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
 				<type>Instant</type>
 				<maintype>Instant</maintype>
-				<manacost>W</manacost>
-				<cmc>1</cmc>
+				<manacost>1W</manacost>
+				<cmc>2</cmc>
 				<colors>W</colors>
 				<coloridentity>W</coloridentity>
 			</prop>
@@ -2428,7 +2427,7 @@ Miracle {2}{U} (You may cast this card for its miracle cost when you draw it if 
 			<name>Shard of the Suncore</name>
 			<text>When this artifact enters and whenever you draw your second card each turn, put a charge counter on this artifact.
 {2}, {T}: Remove any number of counters from this artifact. Put twice that many +1/+1 counters on target permanent you control. You may have it becomes a 0/0 Elemental creature in addition to its other types. Activate only as a sorcery.</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/138.png" num="143">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/138.png" num="144">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2517,7 +2516,7 @@ As an additional cost to cast an enchantment spell, you may pay {X} and X life, 
 			<name>Disgraced Scitoran</name>
 			<text>Flying
 Whenever this creature attacks, choose target creature defending player controls. That creature&apos;s controller may tap it. If they don&apos;t, creatures you control gain menace until end of turn.</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/143.png" num="129">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/143.png" num="130">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2606,7 +2605,7 @@ Whenever you cast a creature spell, you lose 1 life.</text>
 		</card>
 		<card>
 			<name>Papercut</name>
-			<text>This spell deals 3 damage to target attacking or blocking creature. Scry 1.</text>
+			<text>Papercut deals 3 damage to target attacking or blocking creature. Scry 1.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/148.png" num="22">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -2662,7 +2661,7 @@ When this Enigma is defeated, return the exiled card to the battlefield under yo
 			<name>Bloodshot Beholder</name>
 			<text>When this creature enters, you may discard a card. If you do, this creature deals damage to up to one nonplayer target equal to half the amount of mana spent to cast this creature, rounded up.
 Miracle {X}{2}{R}{R} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/151.png" num="120">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/151.png" num="121">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -2717,7 +2716,7 @@ When this Enigma is defeated, distribute three +1/+1 counters among creatures yo
 			<name>Sightmite</name>
 			<text>Flash
 Flying
-Whenever this creature enters, create a tapped Thesis token and put two stun counters on that token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)</text>
+When this creature enters, create a tapped Thesis token with two stun counters on it. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/154.png" num="70">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -2842,7 +2841,7 @@ Enchanted creature gets +2/+1.</text>
 		<card>
 			<name>Renegade Orator</name>
 			<text>When this creature enters, each player creates a tapped Thesis token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)
-Whenever a player sacrifices an artifact, each of that player&apos;s opponents creates a 1/1colorless Scout artifact creature token.</text>
+Whenever a player sacrifices a Thesis, each of that player&apos;s opponents creates a 1/1 colorless Scout artifact creature token.</text>
 			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/161.png" num="29">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -2878,7 +2877,7 @@ Whenever a player sacrifices an artifact, each of that player&apos;s opponents c
 		<card>
 			<name>Irrepressible Instinct</name>
 			<text>Untap target creature you control. After this main phase, there is an additional combat phase. Only the chosen creature can attack during that combat phase and only one creature can block it that combat if able.</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/163.png" num="135">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/163.png" num="136">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3060,11 +3059,11 @@ Miracle {2}{B}{B} (You may cast this card for its miracle cost when you draw it 
 			<text>Haste
 Damage can&apos;t be prevented.
 Players can&apos;t gain life.</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/173.png" num="140">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/173.png" num="141">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
-				<type>Creature — Fox</type>
+				<type>Creature — Wolf</type>
 				<maintype>Creature</maintype>
 				<manacost>1RR</manacost>
 				<cmc>3</cmc>
@@ -3166,8 +3165,7 @@ Whenever this creature enters, if you cast it, return up to three target artifac
 		<card>
 			<name>Nowhere Hydrosophist</name>
 			<text>Flash
-Whenever this creature enters or you cast a noncreature spell, create a Thesis token. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)
-{2}, Sacrifice an artifact: This creature gains hexproof until end of turn.</text>
+Whenever this creature enters or you cast a noncreature spell, create a Thesis token. This ability triggers only once each turn. (It&apos;s an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/179.png" num="59">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -3204,7 +3202,7 @@ Miracle {2}{B} (You may cast this card for its miracle cost when you draw it if 
 			<text>Whenever you draw your second card each turn, put a kindle counter on this enchantment.
 {1}{R}, Remove two kindle counters from this enchantment: This enchantment deals 2 damage to any target.
 {6}{R}, Remove seven kindle counters from this enchantment and sacrifice it: This enchantment deals 7 damage divided as you choose among any number of targets.</text>
-			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/181.png" num="130">SPX</set>
+			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/181.png" num="131">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3258,7 +3256,7 @@ Whenever one or more counters are removed from this Enigma, you may sacrifice up
 		<card>
 			<name>Cast into Nowhere</name>
 			<text>Each player shuffles each nonland permanent they control into their library. Starting with you, each player reveals cards from the top of their library until they reveal cards with total mana value equal to or greater than the total of permanents they shuffled in this way. Then that player may cast any number of cards exiled this way without paying their mana cost.</text>
-			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/184.png" num="123">SPX</set>
+			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/184.png" num="124">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3291,7 +3289,7 @@ When this creature enters, counter target activated or triggered ability from a 
 		</card>
 		<card>
 			<name>Expose to Eternity</name>
-			<text>Put all creatures on the bottom of their owners&apos; libraries. If this spell was a miracle, create three 1/1 colorless Scout artifact creature tokens.
+			<text>Put all creatures on the bottom of their owners&apos; libraries in a random order. If this spell was a miracle, create three 1/1 colorless Scout artifact creature tokens.
 Miracle {4}{W}{W} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/186.png" num="15">SPX</set>
 			<prop>
@@ -3367,7 +3365,7 @@ During your turn, permanents you control are indestructible.</text>
 			<text>Flying
 When Autarcha Mythbreaker enters, discard your hand, then create four Thesis tokens. (They&apos;re artifacts with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.&quot;)
 Players can&apos;t activate abilities of artifacts they control if they&apos;ve activated an ability of an artifact this turn.</text>
-			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/190.png" num="119">SPX</set>
+			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/190.png" num="120">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3616,7 +3614,7 @@ Whenever you cast a noncreature spell, you may pay {X} and X life, where X is 5 
 		</card>
 		<card>
 			<name>Gelatinous Strider</name>
-			<text>At the beginning of combat on your turn, you may sacrifice a permanent. If you do, put a +1/+1 counter on each creature you control.
+			<text>At the beginning of combat on your turn, you may sacrifice another nonland permanent. If you do, put a +1/+1 counter on each creature you control.
 When this creature dies, if it wasn&apos;t a token, create a token that&apos;s a copy of it except the token is a 2/2.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/204.png" num="201">SPX</set>
 			<prop>
@@ -3741,7 +3739,7 @@ When this Enigma enters or is defeated, put an exalted counter on up to four oth
 		<card>
 			<name>Archive Intruder</name>
 			<text>Ward—Discard a card.
-If you would draw a card and you haven&apos;t sacrificed a Thesis token this turn, instead create a Thesis token.. (This includes by Thesis tokens. A Thesis token is an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)</text>
+If you would draw a card and you haven&apos;t sacrificed a Thesis token this turn, instead create a Thesis token. (This includes by Thesis tokens. A Thesis token is an artifact with &quot;{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/211.png" num="80">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -3876,7 +3874,7 @@ Each Aura card in your hand has miracle. It&apos;s miracle cost is equal to its 
 		<card>
 			<name>Geomantic Overhaul</name>
 			<text>Sacrifice a land: Exile the top two cards of your library. You may play those cards this turn. Activate only as a sorcery and only once each turn.</text>
-			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/219.png" num="133">SPX</set>
+			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/219.png" num="134">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3894,7 +3892,7 @@ Each Aura card in your hand has miracle. It&apos;s miracle cost is equal to its 
 			<text>Trample
 Ward—Pay 7 life.
 Whenever this creature deals combat damage to a player, create a token that&apos;s a copy of this creature unless that player has this creature deal 7 damage to them.</text>
-			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/220.png" num="137">SPX</set>
+			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/220.png" num="138">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3993,8 +3991,8 @@ Activated abilities of tokens you control cost &quot;Sacrifice this token&quot; 
 				<side>front</side>
 				<type>Creature — Fish Incarnation</type>
 				<maintype>Creature</maintype>
-				<manacost>UUU</manacost>
-				<cmc>3</cmc>
+				<manacost>2UU</manacost>
+				<cmc>4</cmc>
 				<colors>U</colors>
 				<coloridentity>U</coloridentity>
 				<pt>3/3</pt>
@@ -4040,7 +4038,7 @@ Whenever you sacrifice a Thesis, you lose life equal to the number of cards in y
 			<text>Enchant artifact or creature you control
 Enchanted permanent is an artifact creature with base power and toughness 4/4 in addition to its other types.
 {3}{R}: Create a token that&apos;s a copy of this Aura attached to target artifact or creature. Activate only as a sorcery.</text>
-			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/228.png" num="118">SPX</set>
+			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/228.png" num="119">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -4074,7 +4072,7 @@ Whenever Hypothesis enters, you may search your library for a riddle card, revea
 		</card>
 		<card>
 			<name>Bound Together</name>
-			<text>Search your library and graveyard for up to two target creature cards with mana value X or less and up to two Aura cards with mana value X or less and exile them. Put each creature card revealed this way onto the battlefield, then you may cast each Aura card revealed this way without paying their mana costs. Each Aura cast this way must target a different creature put onto the battlefield this way.</text>
+			<text>Search your library and graveyard for up to two creature cards each with mana value X or less and up to two Aura cards with mana value X or less and exile them. Put each creature card revealed this way onto the battlefield, then you may cast each Aura card revealed this way without paying their mana costs. Each Aura cast this way must target a different creature put onto the battlefield this way.</text>
 			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/230.png" num="156">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -4375,14 +4373,14 @@ Whenever enchanted land is tapped for mana, its controller adds an additional {G
 			<tablerow>2</tablerow>
 		</card>
 		<card>
-			<name>Spectacle Mage // Flare for Flair</name>
+			<name>Artiste Mage // Flare for Flair</name>
 			<text>Prowess (Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)
 This creature enters prepared. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
 
 ---
 
 Exile the top card of your library. You may play it this turn.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/246.png" num="144">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/246.png" num="118">SPX</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -4427,7 +4425,7 @@ This creature enters prepared. (While it&apos;s prepared, you may cast a copy of
 ---
 
 Target creature gains haste and trample until end of turn.</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/248.png" num="131">SPX</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/SPX-files/img/248.png" num="132">SPX</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -4708,10 +4706,10 @@ Create a tapped 2/2 black Eye Horror creature token.</text>
 		<card>
 			<name>The Rule of Three</name>
 			<text>(As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)
-Create a 1/1 white Advisor creature token.
-I — You gain 2 life.
-Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
-II — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.</text>
+I — Create a 1/1 white Advisor creature token.
+II — You gain 2 life.
+III — Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
+IV — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.</text>
 			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/261.png" num="276">SPX</set>
 			<prop>
 				<layout>saga</layout>
@@ -4728,11 +4726,13 @@ II — Reveal the top four cards of your library. Put up to two permanent cards 
 		<card>
 			<name>Actions Reflect Thought</name>
 			<text>You can&apos;t cast this spell if you control three or more permanents.
-Flying, double strike, lifelink
-Discard a card: This creature gains hexproof until end of turn. Tap it.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/262.png" num="277">SPX</set>
+Flying, lifelink
+Discard a card: This creature gains hexproof until end of turn. Tap it.
+---
+(Back): Wistful Sphinx</text>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/262_front.png" num="277a">SPX</set>
 			<prop>
-				<layout>normal</layout>
+				<layout>transform</layout>
 				<side>front</side>
 				<type>Riddle Creature — Elemental</type>
 				<maintype>Creature</maintype>
@@ -4740,27 +4740,31 @@ Discard a card: This creature gains hexproof until end of turn. Tap it.</text>
 				<cmc>5</cmc>
 				<colors>WU</colors>
 				<coloridentity>WU</coloridentity>
-				<pt>4/6</pt>
+				<pt>6/4</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Wistful Sphinx</related>
 		</card>
 		<card>
 			<name>Wistful Sphinx</name>
-			<text>Flying, first strike
-Discard a card: Counter target spell that targets this creature if it has the same mana value as the discarded card.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/263.png" num="279">SPX</set>
+			<text>Flying, lifelink
+Discard a card: Counter target spell that targets this creature if it has the same mana value as the discarded card.
+---
+(Front): Actions Reflect Thought</text>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/262_back.png" num="277b">SPX</set>
 			<prop>
-				<layout>normal</layout>
-				<side>front</side>
+				<layout>transform</layout>
+				<side>back</side>
 				<type>Creature — Sphinx</type>
 				<maintype>Creature</maintype>
-				<manacost>1WU</manacost>
-				<cmc>3</cmc>
+				<manacost>2WU</manacost>
+				<cmc>4</cmc>
 				<colors>WU</colors>
 				<coloridentity>WU</coloridentity>
 				<pt>3/3</pt>
 			</prop>
 			<tablerow>2</tablerow>
+			<related attach="transform">Actions Reflect Thought</related>
 		</card>
 		<card>
 			<name>Worldshaper Apprentice // Prismatic Lens</name>
@@ -4993,7 +4997,7 @@ Enchanted land is a 4/4 creature with haste and &quot;When this land dies, retur
 ---
 
 Copy target activated or triggered ability from a non-Cat source you control.</text>
-			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/274.png" num="138">SPX</set>
+			<set rarity="uncommon" picurl="https://DNAZangy.github.io/sets/SPX-files/img/274.png" num="139">SPX</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -5198,7 +5202,7 @@ This creature enters prepared. (While it&apos;s prepared, you may cast a copy of
 ---
 
 You may exile a white card from your hand rather than pay this spell&apos;s mana cost.
-Return all permanent cards in your graveyard that were put there from the battlefield this turn.</text>
+Return all permanent cards in your graveyard that were put there from the battlefield this turn to the battlefield.</text>
 			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/283.png" num="4">SPX</set>
 			<prop>
 				<layout>adventure</layout>
@@ -5290,7 +5294,7 @@ Whenever you cast a noncreature spell, this creature gains flying until end of t
 ---
 
 Target player draws three cards, loses 3 life, and gets three poison counters. (A player with ten or more poison counters loses the game.)</text>
-			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/287.png" num="126">SPX</set>
+			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/287.png" num="127">SPX</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
@@ -5371,21 +5375,21 @@ Choose one —
 			<tablerow>3</tablerow>
 		</card>
 		<card>
-			<name>Timeless Orator // Time Walk</name>
+			<name>Timeless Orator // Arc of Years</name>
 			<text>Flying
 This creature enters prepared if it was a miracle. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
 Miracle {2}{U}{B} (You may cast this card for its miracle cost when you draw it if it&apos;s the first card you drew this turn.)
 
 ---
 
-Take an extra turn after this one.</text>
+If it isn&apos;t an extra turn, take an extra turn after this one.</text>
 			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/SPX-files/img/291.png" num="193">SPX</set>
 			<prop>
 				<layout>adventure</layout>
 				<side>front</side>
 				<type>Creature — Sphinx Zombie // Sorcery</type>
 				<maintype>Creature</maintype>
-				<manacost>2UB // 1U</manacost>
+				<manacost>2UB // 3U</manacost>
 				<cmc>4</cmc>
 				<colors>UB</colors>
 				<coloridentity>UB</coloridentity>
@@ -5529,7 +5533,7 @@ Each player chooses any number of creatures with total power 4 or less, then sac
 			<text>This spell costs {1} less to cast for each card type among cards in your graveyard.
 [+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.
 [-2]: Ameret deals 3 damage to any target. You gain 3 life.
-[-9]: Create thirty three 1/1 white Cleric creature tokens.</text>
+[-9]: Create thirty-three 1/1 white Cleric creature tokens.</text>
 			<set rarity="mythic" picurl="https://DNAZangy.github.io/sets/SPX-files/img/298.png" num="213">SPX</set>
 			<prop>
 				<layout>normal</layout>
@@ -5970,7 +5974,7 @@ Equip {1} ({1}: Attach to target creature you control. Equip only as a sorcery.)
 			<text>[0]: Each opponent discards a card. If a land card was discarded this way, draw a card.
 [-3]: Target nonland permanent gains indestructible until end of turn if you control it. Otherwise, destroy it.
 [-8]: Look at the top half of your library, rounded up. You may cast two cards from among them by paying 1 life rather than their mana costs, then shuffle.</text>
-			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/323.png" num="293">SPX</set>
+			<set rarity="special" picurl="https://DNAZangy.github.io/sets/SPX-files/img/323.png" num="292">SPX</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>

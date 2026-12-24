@@ -1,4 +1,205 @@
-﻿VERSION 1 CHANGELOG
+﻿VERSION 2 CHANGELOG
+====================
+
+Expedition Chaperone added.
+Intrusive Insight added.
+Artiste Mage added.
+
+Expedition Champion removed.
+Instrusive Insight removed.
+Spectacle Mage removed.
+Wistful Sphinx removed.
+
+Consult
+
+Rehabilitation Vault
+rules_text: Ward {2} [i](Whenever this permanent becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+When this artifact enters, exile target creature or enchantment an opponent controls until this artifact leaves the battlefield. => Ward {2} [i](Whenever this artifact becomes the target of a spell or ability an opponent controls, counter it unless that player pays {2}.)[/i]
+When this artifact enters, exile target creature or enchantment an opponent controls until this artifact leaves the battlefield.
+
+Life Flashes, Death Lingers
+cost: {W}{B} => {1}{W}{B}
+pt: 3/2 => 3/3
+
+Masks on Blank Canvas
+rules_text: Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+Boast — {T}: Create a 3/3 blue Elemental creature token. Draw a card. [i](Activate only if this creature attacked this turn and only once each turn.)[/i] => Prowess [i](Whenever you cast a noncreature spell, this creature gets +1/+1 until end of turn.)[/i]
+Boast — {T}: Draw a card. [i](Activate only if this creature attacked this turn and only once each turn.)[/i]
+
+Right Moment Never Comes
+rules_text: Choose one — 
+• Counter target spell. This spell deals 3 damage to that spell's controller.
+• Draw two cards, then discard a card. => Choose one — 
+• Counter target spell. Right Moment Never Comes deals 3 damage to that spell's controller.
+• Draw two cards, then discard a card.
+
+Observed Only in Death
+rules_text: Deathtouch
+Whenever this creature deals combat damage, mill three cards.
+{2}{B}, Discard this creature: Target creature gets -3/-3 until end of turn. => Deathtouch
+Whenever this creature deals combat damage, mill three cards.
+{2}{B}, Discard this card: Target creature gets -3/-3 until end of turn.
+
+Choices Splitting Timelines
+rules_text: Flash
+Whenever you cast this spell, counter it. When you do, counter up to one target spell.
+Flying
+When this creature enters, if you cast it, return target permanent card from your graveyard to your hand. => Flash
+When you cast this spell, counter it. When you do, counter up to one target spell.
+Flying
+When this creature enters, if you cast it, return target permanent card from your graveyard to your hand.
+
+Remoreseless Dunes
+
+Book Worm
+
+Neglected Creeper
+rules_text: This spell can't be countered
+Trample
+Ward {3} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)[/i]
+This creature enters with twice X +1/+1 counters on it. => This spell can't be countered.
+Trample
+Ward {3} [i](Whenever this creature becomes the target of a spell or ability an opponent controls, counter it unless that player pays {3}.)[/i]
+This creature enters with twice X +1/+1 counters on it.
+
+Bitterness
+
+Imposing Precedent
+rules_text: Flash
+Flying
+As Imposing Precedent enters, choose a card name.
+Spells with the chosen name cost {3} more to cast and spells prepared with permanents with the chosen name cost {3} more to cast. => Flying
+As Imposing Precedent enters, choose a card name.
+Spells with the chosen name cost {3} more to cast and spells prepared with permanents with the chosen name cost {3} more to cast.
+
+Shape the Biosphere
+rules_text: Create two 1/1 blue Shapeshifter creature tokens with changeling. [i](This card is every creature type.)[/i] => Create two 1/1 blue Shapeshifter creature tokens with changeling. [i](They have every creature type.)[/i]
+
+Null Hypothesis
+cost: {W} => {1}{W}
+rules_text: Exile target artifact, creature, or planeswalker. Its controller creates a Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i] => Exile target artifact, creature, or planeswalker. Its controller creates a tapped Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+
+Papercut
+rules_text: This spell deals 3 damage to target attacking or blocking creature. Scry 1. => Papercut deals 3 damage to target attacking or blocking creature. Scry 1.
+
+Sightmite
+rules_text: Flash
+Flying
+Whenever this creature enters, create a tapped Thesis token and put two stun counters on that token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i] => Flash
+Flying
+When this creature enters, create a tapped Thesis token with two stun counters on it. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+
+Renegade Orator
+rules_text: When this creature enters, each player creates a tapped Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+Whenever a player sacrifices an artifact, each of that player's opponents creates a 1/1colorless Scout artifact creature token. => When this creature enters, each player creates a tapped Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+Whenever a player sacrifices a Thesis, each of that player's opponents creates a 1/1 colorless Scout artifact creature token.
+
+Riddle Gnawer
+type: Creature — Fox => Creature — Wolf
+
+Epiphany
+
+Nowhere Hydrosophist
+rules_text: Flash
+Whenever this creature enters or you cast a noncreature spell, create a Thesis token. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+{2}, Sacrifice an artifact: This creature gains hexproof until end of turn. => Flash
+Whenever this creature enters or you cast a noncreature spell, create a Thesis token. This ability triggers only once each turn. [i](It's an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.”)[/i]
+
+Memory Half-Formed
+
+Expose to Eternity
+rules_text: Put all creatures on the bottom of their owners' libraries. If this spell was a miracle, create three 1/1 colorless Scout artifact creature tokens.
+Miracle {4}{W}{W} [i](You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)[/i] => Put all creatures on the bottom of their owners' libraries in a random order. If this spell was a miracle, create three 1/1 colorless Scout artifact creature tokens.
+Miracle {4}{W}{W} [i](You may cast this card for its miracle cost when you draw it if it's the first card you drew this turn.)[/i]
+
+Superego Imperator
+
+Spores of Oxidaat
+
+Sanctioned Warmage
+
+Lyon's Meddling
+
+Gelatinous Strider
+rules_text: At the beginning of combat on your turn, you may sacrifice a permanent. If you do, put a +1/+1 counter on each creature you control.
+When this creature dies, if it wasn't a token, create a token that's a copy of it except the token is a 2/2. => At the beginning of combat on your turn, you may sacrifice another nonland permanent. If you do, put a +1/+1 counter on each creature you control.
+When this creature dies, if it wasn't a token, create a token that's a copy of it except the token is a 2/2.
+
+Vandire, Dragon's Augur
+
+Archive Intruder
+rules_text: Ward—Discard a card.
+If you would draw a card and you haven't sacrificed a Thesis token this turn, instead create a Thesis token.. [i](This includes by Thesis tokens. A Thesis token is an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i] => Ward—Discard a card.
+If you would draw a card and you haven't sacrificed a Thesis token this turn, instead create a Thesis token. [i](This includes by Thesis tokens. A Thesis token is an artifact with “{1}, {T}, Sacrifice this token: Draw two cards, then put a card from your hand on top of your library.)[/i]
+
+Theater of the Mind
+
+Knowledge
+cost: {U}{U}{U} => {2}{U}{U}
+
+Deep and Dread Truth
+
+Bound Together
+rules_text: Search your library and graveyard for up to two target creature cards with mana value X or less and up to two Aura cards with mana value X or less and exile them. Put each creature card revealed this way onto the battlefield, then you may cast each Aura card revealed this way without paying their mana costs. Each Aura cast this way must target a different creature put onto the battlefield this way. => Search your library and graveyard for up to two creature cards each with mana value X or less and up to two Aura cards with mana value X or less and exile them. Put each creature card revealed this way onto the battlefield, then you may cast each Aura card revealed this way without paying their mana costs. Each Aura cast this way must target a different creature put onto the battlefield this way.
+
+The Rule of Three
+rules_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+Create a 1/1 white Advisor creature token.
+I — You gain 2 life.
+Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
+II — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Create a 1/1 white Advisor creature token.
+II — You gain 2 life.
+III — Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
+IV — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.
+special_text: [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+Create a 1/1 white Advisor creature token.
+I — You gain 2 life.
+Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
+II — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped. => [i](As this Saga enters and after your draw step, add a lore counter. Sacrifice after IV.)[/i]
+I — Create a 1/1 white Advisor creature token.
+II — You gain 2 life.
+III — Target creature you control gets +3/+3 until end of turn. Remove all lore counters from this Saga.
+IV — Reveal the top four cards of your library. Put up to two permanent cards revealed this way onto the battlefield tapped.
+
+Actions Reflect Thought
+rules_text: You can't cast this spell if you control three or more permanents.
+Flying, double strike, lifelink
+Discard a card: This creature gains hexproof until end of turn. Tap it. => You can't cast this spell if you control three or more permanents.
+Flying, lifelink
+Discard a card: This creature gains hexproof until end of turn. Tap it.
+pt: 4/6 => 6/4
+
+Uplifted Legate
+
+Arbiter of Passion
+
+Arbiter of Instinct
+
+Arbiter of Law
+
+Arbiter of Perfection
+
+Timeless Orator
+
+Ameret, Faith and Fury
+rules_text: This spell costs {1} less to cast for each card type among cards in your graveyard.
+[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.
+[-2]: Ameret deals 3 damage to any target. You gain 3 life.
+[-9]: Create thirty three 1/1 white Cleric creature tokens. => This spell costs {1} less to cast for each card type among cards in your graveyard.
+[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.
+[-2]: Ameret deals 3 damage to any target. You gain 3 life.
+[-9]: Create thirty-three 1/1 white Cleric creature tokens.
+special_text: This spell costs {1} less to cast for each card type among cards in your graveyard.
+[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.
+[-2]: Ameret deals 3 damage to any target. You gain 3 life.
+[-9]: Create thirty three 1/1 white Cleric creature tokens. => This spell costs {1} less to cast for each card type among cards in your graveyard.
+[+1]: Discard a card, then draw a card. If you discarded a nonland card this way, you may have Ameret become a 3/3 Angel creature with flying, lifelink, indestructible, and haste until end of turn.
+[-2]: Ameret deals 3 damage to any target. You gain 3 life.
+[-9]: Create thirty-three 1/1 white Cleric creature tokens.
+
+
+VERSION 1 CHANGELOG
 ====================
 
 First version published.

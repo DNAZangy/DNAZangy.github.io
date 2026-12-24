@@ -1,7 +1,7 @@
 ﻿[CustomCards]
 	[
 		{
-			"name": "Expedition Champion",
+			"name": "Expedition Chaperone",
 			"rarity": "common",
 			"mana_cost": "{3}{W}",
 			"type": "Creature — Azra Soldier",
@@ -45,7 +45,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Instant",
-			"collector_number": "139",
+			"collector_number": "140",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/4.png"
 			}
@@ -85,7 +85,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Instant",
-			"collector_number": "141",
+			"collector_number": "142",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/8.png"
 			}
@@ -125,7 +125,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Sorcery",
-			"collector_number": "122",
+			"collector_number": "123",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/12.png"
 			}
@@ -215,7 +215,7 @@
 			"rarity": "common",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "121",
+			"collector_number": "122",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/21.png"
 			}
@@ -315,7 +315,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Horror",
-			"collector_number": "134",
+			"collector_number": "135",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/31.png"
 			}
@@ -365,7 +365,7 @@
 			"rarity": "common",
 			"mana_cost": "{3}{R}",
 			"type": "Creature — Kor Warrior",
-			"collector_number": "132",
+			"collector_number": "133",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/36.png"
 			}
@@ -405,7 +405,7 @@
 			"rarity": "common",
 			"mana_cost": "{4}{R}",
 			"type": "Creature — Sphinx",
-			"collector_number": "142",
+			"collector_number": "143",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/40.png"
 			}
@@ -515,7 +515,7 @@
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Goblin Elemental",
-			"collector_number": "136",
+			"collector_number": "137",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/51.png"
 			}
@@ -555,7 +555,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Azra Survivor",
-			"collector_number": "128",
+			"collector_number": "129",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/55.png"
 			}
@@ -573,9 +573,9 @@
 		{
 			"name": "Life Flashes, Death Lingers",
 			"rarity": "special",
-			"mana_cost": "{W}{B}",
+			"mana_cost": "{1}{W}{B}",
 			"type": "Riddle Creature — Elemental",
-			"collector_number": "288",
+			"collector_number": "287",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/57.png"
 			}
@@ -595,7 +595,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}{G}",
 			"type": "Riddle Creature — Elemental",
-			"collector_number": "285",
+			"collector_number": "284",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/59.png"
 			}
@@ -605,7 +605,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}{G}",
 			"type": "Riddle Creature — Elemental",
-			"collector_number": "284",
+			"collector_number": "283",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/60.png"
 			}
@@ -615,7 +615,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}{W}",
 			"type": "Riddle Creature — Elemental",
-			"collector_number": "287",
+			"collector_number": "286",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/61.png"
 			}
@@ -625,7 +625,7 @@
 			"rarity": "special",
 			"mana_cost": "{U}{R}",
 			"type": "Riddle Sorcery",
-			"collector_number": "290",
+			"collector_number": "289",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/62.png"
 			}
@@ -635,7 +635,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{B}",
 			"type": "Riddle Creature — Elemental",
-			"collector_number": "280",
+			"collector_number": "279",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/63.png"
 			}
@@ -645,7 +645,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}{R}",
 			"type": "Riddle Creature — Elemental",
-			"collector_number": "282",
+			"collector_number": "281",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/64.png"
 			}
@@ -675,7 +675,7 @@
 			"rarity": "special",
 			"mana_cost": "{B}{G}",
 			"type": "Riddle Sorcery",
-			"collector_number": "292",
+			"collector_number": "291",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/67.png"
 			}
@@ -685,7 +685,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}{U}{B}{R}{G}",
 			"type": "Legendary Riddle Creature — Sphinx",
-			"collector_number": "298",
+			"collector_number": "297",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/68.png"
 			}
@@ -715,7 +715,7 @@
 			"rarity": "special",
 			"mana_cost": "{G}{U}",
 			"type": "Riddle Instant",
-			"collector_number": "297",
+			"collector_number": "296",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/71.png"
 			}
@@ -725,7 +725,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{B}",
 			"type": "Riddle Creature — Sliver Elemental",
-			"collector_number": "281",
+			"collector_number": "280",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/72.png"
 			}
@@ -735,7 +735,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{R}",
 			"type": "Riddle Battle — Enigma",
-			"collector_number": "283",
+			"collector_number": "282",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/73.png"
 			}
@@ -745,7 +745,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{R}{W}",
 			"type": "Riddle Artifact — Book",
-			"collector_number": "295",
+			"collector_number": "294",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/74.png"
 			}
@@ -755,7 +755,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}{W}",
 			"type": "Riddle Sorcery",
-			"collector_number": "286",
+			"collector_number": "285",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/75.png"
 			}
@@ -765,7 +765,7 @@
 			"rarity": "special",
 			"mana_cost": "{W}{B}",
 			"type": "Riddle Enchantment",
-			"collector_number": "289",
+			"collector_number": "288",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/76.png"
 			}
@@ -775,7 +775,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{U}{R}",
 			"type": "Riddle Sorcery",
-			"collector_number": "291",
+			"collector_number": "290",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/77.png"
 			}
@@ -785,7 +785,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{R}{W}",
 			"type": "Riddle Artifact Creature — Elemental",
-			"collector_number": "294",
+			"collector_number": "293",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/78.png"
 			}
@@ -795,7 +795,7 @@
 			"rarity": "special",
 			"mana_cost": "{1}{G}{U}",
 			"type": "Riddle Creature — Elemental Sphinx",
-			"collector_number": "296",
+			"collector_number": "295",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/79.png"
 			}
@@ -815,7 +815,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Riddle Land",
-			"collector_number": "299",
+			"collector_number": "298",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/81.png"
 			}
@@ -825,7 +825,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Riddle Land",
-			"collector_number": "301",
+			"collector_number": "300",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/82.png"
 			}
@@ -835,7 +835,7 @@
 			"rarity": "special",
 			"mana_cost": "",
 			"type": "Riddle Land",
-			"collector_number": "300",
+			"collector_number": "299",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/83.png"
 			}
@@ -1021,7 +1021,7 @@
 			}
 		},
 		{
-			"name": "Instrusive Insight",
+			"name": "Intrusive Insight",
 			"rarity": "uncommon",
 			"mana_cost": "{U/B}",
 			"type": "Instant",
@@ -1265,7 +1265,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}",
 			"type": "Instant",
-			"collector_number": "124",
+			"collector_number": "125",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/126.png"
 			}
@@ -1315,7 +1315,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}",
 			"type": "Creature — Lizard",
-			"collector_number": "125",
+			"collector_number": "126",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/131.png"
 			}
@@ -1345,7 +1345,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{R}",
 			"type": "Artifact — Equipment",
-			"collector_number": "127",
+			"collector_number": "128",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/134.png"
 			}
@@ -1353,7 +1353,7 @@
 		{
 			"name": "Null Hypothesis",
 			"rarity": "uncommon",
-			"mana_cost": "{W}",
+			"mana_cost": "{1}{W}",
 			"type": "Instant",
 			"collector_number": "21",
 			"image_uris": {
@@ -1385,7 +1385,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}",
 			"type": "Artifact",
-			"collector_number": "143",
+			"collector_number": "144",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/138.png"
 			}
@@ -1435,7 +1435,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{5}{R}{R}",
 			"type": "Creature — Sphinx",
-			"collector_number": "129",
+			"collector_number": "130",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/143.png"
 			}
@@ -1515,7 +1515,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}{R}",
 			"type": "Creature — Eye Horror",
-			"collector_number": "120",
+			"collector_number": "121",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/151.png"
 			}
@@ -1635,7 +1635,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{2}{R}",
 			"type": "Sorcery",
-			"collector_number": "135",
+			"collector_number": "136",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/163.png"
 			}
@@ -1734,8 +1734,8 @@
 			"name": "Riddle Gnawer",
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}{R}",
-			"type": "Creature — Fox",
-			"collector_number": "140",
+			"type": "Creature — Wolf",
+			"collector_number": "141",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/173.png"
 			}
@@ -1815,7 +1815,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}",
 			"type": "Enchantment",
-			"collector_number": "130",
+			"collector_number": "131",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/181.png"
 			}
@@ -1845,7 +1845,7 @@
 			"rarity": "rare",
 			"mana_cost": "{4}{R}{R}{R}",
 			"type": "Sorcery",
-			"collector_number": "123",
+			"collector_number": "124",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/184.png"
 			}
@@ -1905,7 +1905,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}{R}",
 			"type": "Legendary Creature — Sphinx",
-			"collector_number": "119",
+			"collector_number": "120",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/190.png"
 			}
@@ -2195,7 +2195,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{3}{R}",
 			"type": "Enchantment",
-			"collector_number": "133",
+			"collector_number": "134",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/219.png"
 			}
@@ -2205,7 +2205,7 @@
 			"rarity": "rare",
 			"mana_cost": "{5}{R}{R}",
 			"type": "Creature — Elemental",
-			"collector_number": "137",
+			"collector_number": "138",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/220.png"
 			}
@@ -2253,7 +2253,7 @@
 		{
 			"name": "Knowledge",
 			"rarity": "mythic",
-			"mana_cost": "{U}{U}{U}",
+			"mana_cost": "{2}{U}{U}",
 			"type": "Creature — Fish Incarnation",
 			"collector_number": "55",
 			"image_uris": {
@@ -2285,7 +2285,7 @@
 			"rarity": "mythic",
 			"mana_cost": "{1}{R}",
 			"type": "Enchantment — Aura",
-			"collector_number": "118",
+			"collector_number": "119",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/228.png"
 			}
@@ -2461,11 +2461,11 @@
 			}
 		},
 		{
-			"name": "Spectacle Mage",
+			"name": "Artiste Mage",
 			"rarity": "common",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Elf Wizard",
-			"collector_number": "144",
+			"collector_number": "118",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/246.png"
 			}
@@ -2485,7 +2485,7 @@
 			"rarity": "common",
 			"mana_cost": "{2}{R}",
 			"type": "Creature — Human Wizard",
-			"collector_number": "131",
+			"collector_number": "132",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/248.png"
 			}
@@ -2626,18 +2626,15 @@
 			"mana_cost": "{3}{W}{U}",
 			"type": "Riddle Creature — Elemental",
 			"collector_number": "277",
+			"back": {
+				"name": "",
+				"type": "",
+				"image_uris": {
+					"en": "https://DNAZangy.github.io/sets/SPX-files/img/262_back.png"
+				}
+			},
 			"image_uris": {
-				"en": "https://DNAZangy.github.io/sets/SPX-files/img/262.png"
-			}
-		},
-		{
-			"name": "Wistful Sphinx",
-			"rarity": "special",
-			"mana_cost": "{1}{W}{U}",
-			"type": "Creature — Sphinx",
-			"collector_number": "279",
-			"image_uris": {
-				"en": "https://DNAZangy.github.io/sets/SPX-files/img/263.png"
+				"en": "https://DNAZangy.github.io/sets/SPX-files/img/262_front.png"
 			}
 		},
 		{
@@ -2745,7 +2742,7 @@
 			"rarity": "uncommon",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Cat Wizard",
-			"collector_number": "138",
+			"collector_number": "139",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/274.png"
 			}
@@ -2875,7 +2872,7 @@
 			"rarity": "rare",
 			"mana_cost": "{1}{R}",
 			"type": "Creature — Demon",
-			"collector_number": "126",
+			"collector_number": "127",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/287.png"
 			}
@@ -3235,7 +3232,7 @@
 			"rarity": "special",
 			"mana_cost": "{2}{B}{G}",
 			"type": "Legendary Riddle Planeswalker — Derukoskai",
-			"collector_number": "293",
+			"collector_number": "292",
 			"image_uris": {
 				"en": "https://DNAZangy.github.io/sets/SPX-files/img/323.png"
 			}
@@ -3417,7 +3414,7 @@
 	4 Layered Framework
 	4 Book Worm
 	4 Azoren Redactor
-	4 Instrusive Insight
+	4 Intrusive Insight
 	4 Touch of Vagabond
 	4 Neglected Creeper
 	4 Where to Go from Here
@@ -3505,7 +3502,7 @@
 	4 Beckoner of Spirits
 	4 Synesthetic Curator
 [common(6)]
-	8 Expedition Champion
+	8 Expedition Chaperone
 	8 Wrathful Rebuttal
 	8 Utopist Guide
 	8 Oxidaat's Disciple
@@ -3575,7 +3572,7 @@
 	8 Census Keeper
 	8 Cherished Dancer
 	8 Vivarium Tracker
-	8 Spectacle Mage
+	8 Artiste Mage
 	8 Quiverquill Scribe
 	8 Erratic Understudy
 	8 Worldview Shifter
@@ -3591,7 +3588,7 @@
 	8 Expedition Armorer
 	8 Spire Thaumaturge
 [common | masterpiece(1)]
-	8 Expedition Champion
+	8 Expedition Chaperone
 	8 Wrathful Rebuttal
 	8 Utopist Guide
 	8 Oxidaat's Disciple
@@ -3661,7 +3658,7 @@
 	8 Census Keeper
 	8 Cherished Dancer
 	8 Vivarium Tracker
-	8 Spectacle Mage
+	8 Artiste Mage
 	8 Quiverquill Scribe
 	8 Erratic Understudy
 	8 Worldview Shifter
@@ -3677,7 +3674,7 @@
 	8 Expedition Armorer
 	8 Spire Thaumaturge
 [foil(1)]
-	12 Expedition Champion
+	12 Expedition Chaperone
 	12 Wrathful Rebuttal
 	12 Utopist Guide
 	12 Oxidaat's Disciple
@@ -3752,7 +3749,7 @@
 	12 Unnatural Habitat
 	12 Ash Barrens
 	6 Azoren Redactor
-	6 Instrusive Insight
+	6 Intrusive Insight
 	6 Touch of Vagabond
 	6 Neglected Creeper
 	6 Where to Go from Here
@@ -3891,7 +3888,7 @@
 	12 Census Keeper
 	12 Cherished Dancer
 	12 Vivarium Tracker
-	12 Spectacle Mage
+	12 Artiste Mage
 	12 Quiverquill Scribe
 	12 Erratic Understudy
 	12 Worldview Shifter
@@ -3943,7 +3940,7 @@
 	1 Ameret, Faith and Fury
 	1 Lyon, Mage of the Wastes
 [wildcard(1)]
-	6 Expedition Champion
+	6 Expedition Chaperone
 	6 Wrathful Rebuttal
 	6 Utopist Guide
 	6 Oxidaat's Disciple
@@ -4018,7 +4015,7 @@
 	6 Unnatural Habitat
 	6 Ash Barrens
 	15 Azoren Redactor
-	15 Instrusive Insight
+	15 Intrusive Insight
 	15 Touch of Vagabond
 	15 Neglected Creeper
 	15 Where to Go from Here
@@ -4157,7 +4154,7 @@
 	6 Census Keeper
 	6 Cherished Dancer
 	6 Vivarium Tracker
-	6 Spectacle Mage
+	6 Artiste Mage
 	6 Quiverquill Scribe
 	6 Erratic Understudy
 	6 Worldview Shifter

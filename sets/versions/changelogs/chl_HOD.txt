@@ -1,4 +1,841 @@
-﻿VERSION 6 CHANGELOG
+﻿VERSION 7 CHANGELOG
+====================
+
+
+
+Sandrock Blacksmith
+rules_text: Whenever Sandrock Blacksmith or another creature enters under your control, create a Weapon token in your reserves. [i](It's an Equipment with equip {2} and “Equipped creature gets +1/+1.” {3}: Put up to three tokens from your reserves onto the battlefield. Activate only as a sorcery.)[/i]
+Equipment you control have “Sacrifice this Equipment: Equipped creature gains indestructible until end of turn.” => Equipped creatures you control have ward {2}.
+Whenever Sandrock Blacksmith enters, create a Weapon token. When you do, you may attach it to another target creature you control. [i](It's an Equipment with equip {2} and “Equipped creature gets +1/+1.”)[/i]
+
+Scorched Earth
+
+The Aciesblade
+
+Leon's Claim
+
+Mirrorkin's Bargain
+
+Sovereign Echomage
+rules_text: Whenever another nontoken creature you control leaves the battlefield without dying, you may create a token that's a copy of that creature in your reserves. [i]({3}: Put up to three tokens from your reserves onto the battlefield. Activate only as a sorcery.)[/i] => Once each turn, when another nontoken creature you control leaves the battlefield without dying, you may create a token that's a copy of that creature in your reserves. [i]({3}: Put up to three tokens from your reserves onto the battlefield. Activate only as a sorcery.)[/i]
+
+Idol of Forgotten Gods
+rules_text: Flying
+Sycophant, sycophant [i](Whenever this permanent deals damage to a player or planeswalker, the next spell you cast this turn costs {2} less to cast.)[/i]
+{T}: Add {U}.
+{U}: Until end of turn, Idol of Forgotten Gods becomes a 2/1 Bird artifact creature. => Flying
+Sycophant, sycophant [i](Whenever this permanent deals damage to a player or planeswalker, the next spell you cast this turn costs {2} less to cast.)[/i]
+{T}: Add {U}.
+{0}: Until end of turn, Idol of Forgotten Gods becomes a 2/1 Bird artifact creature. Activate only once each turn.
+
+Takers of Voice
+cost: {4}{U}{U} => {3}{U}{U}
+rules_text: Sneak {3}{U}{U} [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blocker's step. This creature enters tapped and attacking.)[/i]
+Flying
+Whenever Takers of Voice enters, gain control of target nonland permanent for as long as you control Takers of Voice. => Sneak {3}{U}{U} [i](You may cast this spell for {3}{U}{U} if you also return an unblocked attacker you control to hand during the declare blocker's step. This creature enters tapped and attacking.)[/i]
+Flying
+Takers of Voice has hexproof as long as it is tapped.
+Whenever Takers of Voice enters, gain control of target nonland permanent for as long as you control Takers of Voice.
+
+Inquisitive Otter
+
+Geistwald Kraken
+
+Beachside Drake
+pt: 3/1 => 2/3
+
+Domineering Mirrorkin
+
+Royal Seeker
+
+Unending Malice
+
+Thriving Hyena
+
+Taken by House Vance
+
+Vance Informant
+cost: {3}{B} => {2}{B}{B}
+rules_text: Flying
+Sycophant [i](Whenever this creature deals damage to a player or planeswalker, the next spell you cast this turn costs {1} less to cast.)[/i]
+Whenever Vance Informant deals combat damage to a player or planeswalker, mill three cards. Return one with the highest mana value to your hand, then you lose life equal to the total mana value of the other two cards milled this way. => Flash
+Flying
+Sycophant [i](Whenever this creature deals damage to a player or planeswalker, the next spell you cast this turn costs {1} less to cast.)[/i]
+At the beginning of your post combat main phase, an opponent chooses a nonland card in your graveyard. You may cast that card. If you don't, exile it and Vance Informant deals 2 damage to that player.
+
+Sapner Hexcrafter
+
+Plaskett Trickster
+
+Virulent Hexer
+
+Closure
+
+Knight of the Endless War
+
+Fervent Demagogue
+cost: {3}{R} => {1}{R}
+rules_text: Permanents you control have sycophant. [i](Whenever they deal damage to a player or permanent, the next spell you cast costs {1} less to cast.)[/i]
+{R}, Discard a card: Exile the top two cards of your library. You may play those cards this turn. => Sycophant [i](Whenever this creature deals damage to a player or planeswalker, the next spell you cast this turn costs {1} less to cast.)[/i]
+Whenever a player casts a spell with mana value 3 or less, Fervent Demagogue deals 1 damage to them.
+pt: 4/4 => 2/2
+
+Ardleby Gatekeeper
+
+Geistwald Deceiver
+
+Usurp
+
+Standoff at Beachside
+
+William's Epiphany
+
+Blazing Phoenix
+
+Thorough Conflagration
+
+Herald of Storms
+
+House Negotiations
+
+Quirky Chameleon
+
+Ranulf, the Seed of Sapner
+
+Geistwald Amalgam
+
+Geistwald Abomination
+
+Choice of Salvations
+
+Chorus of the Silberwald
+
+Blight-Tipped Hunter
+
+Sapner Trapper
+
+One with the Geistwald
+
+Oriel Rivers, Wings of Worth
+pt: 3/3 => 4/4
+
+Elias Plaskett, Hidden Blade
+
+Wulfric Hook, Lord of Ends
+
+The Empty Throne of Phyre
+
+Conrad Whitaker, Protector
+
+Minna Radcliff, the Swift
+
+Gosfridus Turnberry
+
+Dovizia Attwater, the Learned
+
+Daring General
+
+In Defiance
+cost: {U}{R}{W} => {1}{U}{R}{W}
+rules_text: {2}, Forsake: Target creature gets +3/+3 until end of turn. Activate only outside of combat. [i](To forsake, sacrifice creatures with total toughness 3 or more.)[/i]
+Whenever a creature you control dies, draw a card, then discard a card. => When In Defiance enters, create a 3/3 Knight creature token that's all colors.
+Forsake: Target creature you control gets +3/+3 until end of turn. Activate only outside of combat. [i](To forsake, sacrifice creatures with total toughness 3 or more.)[/i]
+Whenever a creature you control deals 6 or more damage, draw a card.
+
+Inspiring Castellan
+cost: {1}{U}{R}{W} => {2}{U}{R}{W}
+rules_text: Flying
+At the beginning of your upkeep, you may forsake. If you do, reveal the top card of your library until you reveal a nonland card with mana value 4 or less. You may cast that card without paying its mana cost. If you don't, put that card into your hand. [i](To forsake, sacrifice creatures with total toughness 3 or more.)[/i] => Flash
+Flying
+When Inspiring Castellan enters, create a 1/1 blue Scout creature token.
+Forsake: Inspiring Castellan gains hexproof, lifelink, and indestructible until end of turn. [i](To forsake, sacrifice creatures with total toughness 3 or more.)[/i]
+pt: 3/3 => 5/4
+
+Edict of the Mirrorkin
+
+Bamboozle
+
+Whisperer of Armies
+rules_text: Whenever you cast a noncreature spell, create an X/X black Army creature token, where X is the number of spells you've cast this turn.
+Whenever you attack, Armies you control gain trample until end of turn if their total power is 4 or greater. The same is true for menace and 8 or greater and lifelink for 12 or greater. => Bloom [i](Whenever you cast a spell that targets this creature, you may pay that spell's mana cost. If you do, copy that spell. You may choose new targets for the copy.)[/i]
+Whenever you cast a noncreature spell, create an X/X black Army creature token, where X is the number of spells you've cast or copied this turn.
+pt: 3/3 => 3/4
+
+Weight of War
+
+Scars of Wars Past
+
+Succession Scandal
+
+Castle Delta Agitator
+rules_text: Sneak {3}{B}{G}{U} [i](You may cast this spell for {3}{B}{G}{U} if you also return an unblocked attacker you control to hand during the declare blocker's step. This creature enters tapped and attacking.)[/i]
+Whenever Castle Delta Agitator deals combat damage to a player or planeswalker, you may cast target card in your graveyard without paying its mana cost. If you do, exile that card as it resolves. => Sneak {B}{G}{U} [i](You may cast this spell for {B}{G}{U} if you also return an unblocked attacker you control to hand during the declare blocker's step. This creature enters tapped and attacking.)[/i]
+When Castle Delta Agitator enters, if you cast it, destroy target nonland permanent. It's controller draws a card.
+pt: 4/4 => 3/2
+
+Cherrywood Elite
+
+Stoic at Graven Laughs
+rules_text: This spell can't be countered.
+Flying
+Ward—Discard two cards.
+Whenever Stoic at Graven Laughs enters, attacks, or an opponent discards one or more cards, you draw two cards and gain 2 life. => This spell can't be countered.
+Flying
+Ward—Discard a card.
+Whenever Stoic at Graven Laughs enters, each player discards their hand and draws three cards. For each opponent who drew more cards than they discarded, they lose life equal to thrice the difference.
+
+The Crown of Skyspire
+
+Nye Scoundrel
+
+Decisive Judgment
+
+Bennet Terrel, the High King
+
+Bistra Sapner, the Flourishing
+
+Delora Vance, Lord of Laughs
+rules_text: Whenever a player casts a spell with mana value 2 or less, that player loses 2 life.
+At the beginning of each end step, if you lost 4 or more life this turn, create a tapped Treasure token. => Ward—Discard a card
+Spells you cast cost {2} less to cast.
+Whenever you cast a spell, discard a card.
+Whenever a player discards one or more cards, each opponent loses 2 life.
+pt: 3/3 => 4/4
+
+Edith Rey, the Just
+
+Elric Nye, the Pirate King
+
+Castle on the Delta
+
+Skyspire Keep
+
+King's Rock Castle
+
+Hall of Graven Laughs
+
+Fort Sapner
+
+Slabman Stoneplate
+
+Clearing in the Glade
+
+Important Parcel
+
+Overflowing Sanctuary
+
+Extravagent Airship
+
+Travelcart's Care
+
+Whitaker Elite
+
+Switching Shifts
+
+Terrel Battlemage
+
+Imani Whitaker
+
+Noble Griffin
+cost: {1}{W} => {3}{W}
+rules_text: Flying
+Whenever an opponent casts a spell, if the amount of mana spent to cast it was less than its mana value, create a number of 1/1 blue Scout creature tokens in your reserves equal to the difference. [i]({3}: Put up to three tokens from your reserves onto the battlefield. Activate only as a sorcery.)[/i] => Flying
+When Noble Griffin enters, create two 1/1 blue Scout creature tokens.
+Sacrifice a creature: Noble Griffin gains indestructible until end of turn.
+pt: 2/1 => 3/3
+
+Paragon of Stories
+rules_text: Lifelink
+At the beginning of combat on your turn, you may forsake. If you do, put a +1/+1 counter on each creature you control. [i](To forsake, sacrifice creatures with total toughness 3 or more.)[/i]
+{3}{W}: Create a 2/1 red Soldier creature token. It can't block this turn. => Lifelink
+At the beginning of combat on your turn, you may forsake. If you do, put a +1/+1 counter on each creature you control. [i](To forsake, sacrifice creatures with total toughness 3 or more.)[/i]
+{2}{W}: Create a 2/1 red Soldier creature token. Activate only outside of combat.
+
+Wystan Terrel, the Occultist
+cost: {2}{W}{W} => {1}{W}
+rules_text: Lifelink
+When Wystan Terrel enters, create two 1/1 blue Scout creature tokens.
+Sacrifice a creature: Wystan Terrel gains indestructible until end of turn. => Lifelink
+Whenever an opponent casts a spell with mana value greater than the number of lands they control, put a +1/+1 counter on Wystan Terrel.
+
+Heart of Banefort
+
+Trust in the Future
+
+Left to Wander
+
+In Hopeful Caress
+
+Lost at Sea
+
+Nye Battlemage
+
+Many-faced Blade
+
+Flittering Distraction
+
+Pilferer of Shrouded Coasts
+
+Attwater Drakerider
+
+Disappointing Show
+
+Town Busybody
+
+Lodema, Diamond of the Nye
+rules_text: Lodema can't be blocked.
+Whenever one or more creatures you control deal combat damage to a player, put that many theft counters on Lodema.
+{2}{U}, Remove X theft counters from Lodema: Surveil X, then draw a card. X can't be 0. => Flash
+Lodema can't be blocked.
+Whenever one or more creatures you control deal combat damage to a player, put that many theft counters on Lodema.
+{3}{U}, Remove three theft counters from Lodema: Draw a card.
+
+Grasp of the Mirrorkin
+
+Beginning of a Grand Heist
+
+Grand Snail Race at Riverdale
+
+Vance Soulsapper
+
+Vance Battlemage
+
+Voyage to the End of the World
+
+Massacre at King's Rock
+
+Reaper of Graven Laughs
+
+Fueled by Vengeance
+
+On the Knife's Edge
+
+Whitaker Devoted
+
+Plaskett Barber
+
+Tacit Scorpion
+cost: {1}{B} => {2}{B}
+pt: 1/3 => 2/3
+
+Alder, Vance's Claw
+cost: {2}{B} => {1}{B}
+rules_text: Deathtouch, lifelink
+Token creatures you control have sycophant. [i](Whenever this creature deals damage to a player or planeswalker, the next spell you cast this turn costs {1} less to cast.)[/i]
+{2}{B}: Creatures you control gain menace until end of turn. => Deathtouch, lifelink
+Token creatures you control have sycophant. [i](Whenever this creature deals damage to a player or planeswalker, the next spell you cast this turn costs {1} less to cast.)[/i]
+
+Binding Lightning
+
+Torch
+
+William Rey, Lover to All
+
+All-Out Charge
+
+Drenched Euphoria
+
+Death's Sting Captain
+
+Rey Battlemages
+
+Seeker of Blood
+
+Radcliff Electromancer
+
+Catastrophic Dragon
+
+Raving Bomber
+
+Beacon of Greatness
+type: Instant => Sorcery
+
+Turnberry Mediator
+
+The Call to Adventure
+
+Foliage Decoy
+
+Encroach Upon
+
+Hunter's Expertise
+
+Attwater Elite
+
+Sapner Battlemage
+
+Rey Hospitality
+
+Turnberry Overseer
+
+Silberwald Trailblazer
+
+Robust Oxen
+
+Gathering of Lost Souls
+
+Travelcart Guardian
+
+Vindictive Spiral
+
+Guide of Neglected Hopes
+
+Hook Ironmantle
+
+Artillery Shot
+
+Break Out
+
+Phyre Armiger
+
+Bistra's Commander
+
+Standing Army
+
+Whitaker Cavalry
+
+Proof of Divinity
+
+Radcliff Dragoncaller
+
+Naval Artillery
+
+Dirt to Flesh
+
+Restorative Hexer
+
+Kirsa, the Sword of Perle
+cost: {R}{W} => {RW}
+rules_text: Kirsa has first strike as long as she is attacking.
+{2}{R}{W}: Create a Weapon token and attach it to Kirsa. [i](It's an Equipment with equip {2} and “Equipped creature gets +1/+1.”)[/i] => {1}: Kirsa gains first strike until end of turn.
+{2}{R}{W}: Create a Weapon token and attach it to Kirsa. [i](It's an Equipment with equip {2} and “Equipped creature gets +1/+1.”)[/i]
+pt: 3/1 => 2/1
+
+Hillcrest Vanguard
+
+Attwater Warsworn
+
+Cherrywood Groundskeeper
+
+Sapner Decree
+
+Terrel Decree
+rules_text: Choose one. If you control a legendary creature or planeswalker, you may choose two instead.
+• Target player creates two 1/1 blue Scout creature tokens. Prevent all damage that would be dealt to them this turn.
+• Creatures target player controls get +2/+0 until end of turn.
+• Return target creature to its owner's hand. => Choose one. If you control a legendary creature or planeswalker, you may choose two instead.
+• Target player creates two 1/1 blue Scout creature tokens. Prevent all damage that would be dealt to them this turn.
+• Creatures target player controls get +2/+0 and gain trample until end of turn.
+• Return target nonland permanent to its owner's hand.
+
+Vance Decree
+rules_text: Choose one. If you control a legendary creature or planeswalker, you may choose two instead.
+• Target player creates two tapped Treasure tokens.
+• Target player discards two cards.
+• Return target creature card from your graveyard to your hand. => Choose one. If you control a legendary creature or planeswalker, you may choose two instead.
+• Vance Decree deals 2 damage to each creature except for legendary creatures you control.
+• Each opponent discards two cards.
+• Create two Treasure tokens. You gain 2 life.
+
+Rey Decree
+rules_text: Choose one. If you control a legendary creature or planeswalker, you may choose two instead.
+• Target player mills three cards. You may return a land card from your graveyard to your hand.
+• Rey Decree deals 3 damage to any nonplayer target.
+• Destroy target artifact. Rey Decree deals 3 damage to that artifact's controller. => Choose one. If you control a legendary creature or planeswalker, you may choose two instead.
+• Target player mills three cards. You may return a permanent card from your graveyard to your hand.
+• Rey Decree deals 3 damage to any target.
+• Destroy target artifact or enchantment.
+
+Respected Captain
+
+Oaksworn Phantom
+
+Glory on Bloodied Wings
+
+Secluded Arachnomorph
+
+Explore the Great Unknown
+
+Faceless Mirrorkin
+
+Azra Seasonkeeper
+
+Sacred Avenger
+
+Nye Decree
+
+Disciple of Entwined Souls
+
+Scorned Redeemer
+
+Dreamstalker
+
+Skulking Smuggler
+
+Meeting of Powers
+
+Highborn Sovereign
+
+Crossroads of Identity
+
+Whitaker Sigil
+
+Ardleby Hold
+
+Beachside Castle
+
+Castle of Death's Sting
+
+Castle of Shrouded Coasts
+
+Cloudkissed Keep
+
+Hall of Flowing Streams
+
+Riverdale Fortress
+
+Sandrock Castle
+
+Truetower Castle
+
+Turnberry Citadel
+
+Dreadship Vessel
+
+Hulking Vessel
+
+Writ of Supplies
+
+War Map
+
+Wealthy Slabman
+
+Terrel Recruit
+
+Blade of Riverdale
+
+Hardy Bear
+
+Resolute Elk
+
+Glimpse
+
+Royal Send-Off
+
+Blessing at Graven Laughs
+
+Beguiling Soulmage
+cost: {R} => {2}{R}
+pt: 1/1 => 3/2
+
+Guerrilla Ambush
+
+Manacles of Stilled Fury
+
+Dealings at the Delta
+
+Duplicitous Crow
+
+Bounty Setter
+
+Bout on the Deck
+
+Give Penance
+
+Lucky Break
+
+Debt Collection
+
+Vance Devotee
+
+Cherrywood Purification
+
+Impaling Lance
+
+Show of Might
+
+Pull unto Death
+
+Teller of Infinite Tales
+cost: {2}{R} => {R}
+pt: 3/2 => 1/1
+
+Master the Old Ways
+
+Call of the King
+
+Naval Diplomacy
+
+Sandrock Infantry
+
+Summer Tryst
+
+Fort Sapner Caretaker
+
+Roul's High Guard
+
+Kidnapping
+
+Devious Cutthroat
+
+Innocent Rendezvous
+
+Instill with Integrity
+
+Truetower Warden
+
+Tormentor of Tales
+
+Warden of Fort Sapner
+
+Truetower Lookout
+
+Silberwald Ranger
+
+Banefort Skywarden
+
+Vance Racketeers
+pt: 1/1 => 1/2
+
+Turnberry Legionnaire
+
+Phyre Sellsword
+
+Flowing Streams Halberdier
+
+Knight of Skyspire
+
+Enduring Turtle
+
+Sanguine Chalice
+
+Call of the Rose
+
+Qualified Windrigger
+
+Honored Eagle
+
+Nye Recruit
+
+Vance Recruit
+
+Measured Strike
+
+Geistwald Explorer
+
+Battle for the Aciesblade
+
+Thugs at the Shrouded Coast
+
+Terrifying Mongrel
+
+Battle Scars
+
+Spellwild Ouphe
+
+Overcoming Squire
+
+Castle Delta Lookout
+
+Sever the Legacy
+
+Gleaming Courage
+
+Call to Strength
+
+Overzealous Page
+
+Vance Mentor
+
+Slabman Muscle
+
+Rey Recruit
+
+Replenishing Camp
+
+Charitable Faerie
+
+Ardent Warsworn
+
+Fleshborne Horror
+
+Kirsa's Page
+
+Sapner Recruit
+
+Hopeful Spouse
+
+King's Rock Warden
+
+Catharsis of Grief
+
+Expendable Army
+
+Cloudkissed Tracker
+
+Brotherly Comradery
+
+Monarch-Wing Retainer
+
+Overt Warning
+
+Death's Sting Diplomacy
+
+Aggressive Urge
+
+Dishonorable End
+
+Deadly Interrogation
+
+Refuse to Yield
+
+Everturning Crane
+
+Mockery of Innocence
+
+Perle Retainer
+rules_text: When Perle Retainer dies, you may search your library for a legendary card and exile it. If you do, you may play it next turn. => When Perle Retainer dies, you may search your library for a legendary card and exile it. If you do, you may play it during your next turn.
+
+Show of Aggression
+
+Approach of the Newly Crowned
+
+Read the Wingbeats
+
+Bounty Collector
+
+Gaze Upon Greatness
+
+Long Night's Rest
+
+Hexer's Cave
+
+Messenger of Absent Messages
+
+Vance Sigil
+
+Turnberry Sigil
+
+Terrel Sigil
+
+Sapner Sigil
+
+Rivers Sigil
+
+Rey Sigil
+
+Radcliff Sigil
+
+Plaskett Sigil
+
+Phyre Sigil
+
+Attwater Sigil
+
+Perle House Sigil
+
+Nye Sigil
+
+Hook Sigil
+
+Banefort Sigil
+
+Hann, Herald of the Conqueror
+
+Marilye's Revelation
+
+Leon Terrel, Unspoken Heir
+
+Wilmot Nye, the Crafty
+
+Marilye, Heirloom Pilferer
+
+Petula Vance, the Solemn Joke
+
+Waldemar, Forgotten Heir
+rules_text: 
+Once per game, when Waldemar deals combat damage to a player, if he was your chosen heir exile him, then return him to the battlefield transformed under that player's control.
+When Waldemar dies, each opponent discards a card.
+[i][/i] => Heir—It's not game one, you didn't sideboard this game, and you have no other cards in your sanctum. [i](If this card is your chosen heir in your sanctum, you may replace a draw with this card if you've met its condition.)[/i]
+Once per game, when Waldemar deals combat damage to a player, if he was your chosen heir exile him, then return him to the battlefield transformed under that player's control.
+When Waldemar dies, each opponent discards a card.
+special_text: 
+Once per game, when Waldemar deals combat damage to a player, if he was your chosen heir exile him, then return him to the battlefield transformed under that player's control.
+When Waldemar dies, each opponent discards a card.
+[i][/i] => Heir—It's not game one, you didn't sideboard this game, and you have no other cards in your sanctum. [i](If this card is your chosen heir in your sanctum, you may replace a draw with this card if you've met its condition.)[/i]
+Once per game, when Waldemar deals combat damage to a player, if he was your chosen heir exile him, then return him to the battlefield transformed under that player's control.
+When Waldemar dies, each opponent discards a card.
+
+Caryl Rey, the Rose
+
+Capac Suyay, Grim Seeker
+
+Roul Banefort, the Stern
+
+Alger Perle, Lord of Truetower
+rules_text: Ward—Pay 2 life.
+Other legendary creatures you control get +1/+0.
+{3}{R}{W}, Exile Alger Perle, Lord of Truetower from your graveyard: Return target legendary creature card from your graveyard to your hand. => Ward—Pay 2 life.
+Other legendary creatures you control get +1/+0.
+{1}{R}{W}, Exile Alger Perle, Lord of Truetower from your graveyard: Return target legendary creature card from your graveyard to your hand.
+
+Fulchard Sapner, Gentle Giant
+
+Renodet, the Shield of Perle
+cost: {2}{R}{W} => {1}{R}{W}
+rules_text: Trample
+Whenever one or more legendary creatures you control attacks, exile the top card of your library. You may cast that card. When you cast a spell this way, put a +1/+1 counter on Renodet. => Trample, haste
+At the beginning of combat on your turn, choose target creature you control. It gets +2/+0 until end of turn. If it's legendary, all damage that would be dealt to it this turn is dealt to Renodet instead.
+pt: 3/3 => 1/4
+
+Intisuyus Armies
+
+Suyay's Soldier
+
+The Sword of Perle
+
+Scout
+
+The Gentle Giant
+
+Vances Claw
+
+Lover to All
+
+The Diamond of the Nye
+
+The Occultist
+
+Horror
+
+Dewold Army
+
+Young Soldier
+
+Reserves
+
+Destroyed-Knight
+
+Soldier
+
+Knight
+
+The True Heir
+
+Treasure
+
+Weapon
+
+Food
+
+Clue
+
+Spirit
+
+Heir Tracking
+
+
+VERSION 6 CHANGELOG
 ====================
 
 

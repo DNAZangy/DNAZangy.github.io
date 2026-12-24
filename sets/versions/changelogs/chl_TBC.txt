@@ -1,4 +1,590 @@
-﻿VERSION 9 CHANGELOG
+﻿VERSION 10 CHANGELOG
+====================
+
+
+
+Elissia's Charm
+
+Helenne's Charm
+
+Ludolf's Charm
+
+Nimrea's Charm
+
+Elwyn's Charm
+
+Drevos's Charm
+
+Igrath's Charm
+
+Solath's Charm
+
+Ilyan's Charm
+
+Aldegar's Charm
+
+Pale Knight
+
+Candlevane Arcanist
+
+Ashenreach Raider
+
+Nimrea's Marshal
+
+Give It All
+
+Thornmere Reaver
+
+Scarlet Crusader
+
+Elwyn's Scholar
+
+Gracehold Soldier
+
+Make You Bleed
+
+Embervast Cinderhorn
+
+Bones Stay Strong
+
+Heavenshold Supplicant
+
+Telomend Spellblade
+
+Crusher of Crops
+
+Veyran's Champion
+
+Where the Story Goes
+
+Goldenmarch Aide
+
+Maddening Shroud
+
+Vigil Mourner
+
+Wandering Sentry
+
+Leviathan of the Weave
+
+Corpse Reader
+
+Galveth Sorcerer
+
+Stay a Little Longer
+
+Faces in Condensation
+
+Must Be Dreaming
+
+Ashenreach Packcaller
+
+Arcadian Aspirant
+
+Sacred Guardian
+
+Tides Carry You Back
+
+Duress
+
+Paindrunk Pyromancer
+
+Telomend Sentinel
+
+Iridescent Warden
+
+Tell Tale Scholar
+
+The Dreamer's Decree
+
+Conceited Firestarter
+
+Branching Maze Crawler
+
+Drifting Phantasm
+
+Hunt
+
+Blazing Skirmisher
+
+Thornmere Crusher
+
+Drifting Pathfinder
+
+Adherent of Vraxxis
+
+Heavenshold Revenant
+
+Telomend Channeler
+
+Done Dancing
+
+Fall from the Heavens
+
+Flutter
+
+Dusk Raider
+
+Embervast Defiler
+
+Shatter the System
+
+Give Back in Kind
+
+Telemiscommunications
+
+Fire from the Heavens
+
+Arcadian Forager
+
+Duty
+
+Vertigo of Bliss
+
+Chokehold
+
+Even in Arcadia
+
+Resist the Violence
+
+Conqueror of Dreams
+
+High Water Deserter
+
+Arms Still Swinging
+
+Coming to the Surface
+
+Arcadian Iron Guard
+
+Unwise Bargain
+
+Old Kingdoms Rising
+
+Light Up the Sky
+
+Graneth Intimidator
+
+Annals Collector
+
+Oilskin Colossus
+
+Dream Surgeon
+
+Valeshorn Survivor
+
+Through Death, Action
+
+Melody of Silence
+
+Sage of the Final Parallel
+
+Thornmere Reaper
+
+Scarlet Hunt
+
+Goldenmarch Champion
+
+Graneth Caller
+
+It's Good to Be in Love
+
+Tidal Scholar
+
+Cold Love, Hot Blood
+
+Breaker of Structures
+
+Tide Carried Ghost
+
+Goodnight and Go
+
+Valeshorn Stalwart
+
+All-Consuming Obsession
+
+Misery's Spiral
+
+Stalker of the Evergreens
+
+Psychobabble
+
+Ashenreach Herald
+
+Army of Two
+
+Telomend Whisperer
+
+Goldenmarch Soldier
+
+Visceral Rite
+
+Lovelorn Spirit
+
+Scholar's Delight
+
+Past the Edge
+
+Galveth Cavalier
+
+Calming Resilience
+
+Stormy Sea Drake
+
+Dream's Inquisitor
+
+Sear
+
+Crystalline Compass
+
+Cultivator of the Pattern
+
+Prismatic Striker
+
+Bad Body Double
+
+Empty Road Skirmisher
+
+Jaws of Fate
+
+Candlevane Wraith
+
+Evergreen Stag
+
+Crumbling Heart
+
+Magnanimous Magistrate
+
+Pensive Dragoon
+
+Blacklit Revivalist
+
+Red River Corsair
+
+The Pattern's Gift
+
+Mouth of Infinity
+
+Minds Without Fear
+
+Invoker of Vorkath
+
+Arcadian Arcanist
+
+Neglected Spires Phantom
+
+Weft Revenant
+
+Silencer of the Dream
+
+Angry Angel
+
+Skittering Behemoth
+
+Fractured Saint
+
+Dominion's End
+
+Flex on a Full Moon
+
+Total Dominion
+
+Splitting Skin
+
+Unspoken Devotee
+
+Viscerath Abomination
+
+Abandoning Heaven
+
+Helenne's Zealot
+
+Blacklit Harbinger
+
+Burning Bright
+
+Sanctuary of the Pattern
+
+Hollow Coronation
+
+Clear the Area
+
+Blacklit Hierophant
+
+Ashenreach Hellhound
+rules_text: Menace
+Elation [i](When this creature deals combat damage to a player, you may sacrifice it to trigger its “enters” ability and surveil 1.)[/i]
+When Ashenreach Hellhound enters, discard your hand, then create three Clue tokens. => Menace
+Elation [i](When this creature deals combat damage to a player, you may sacrifice it to trigger its “enters” ability and surveil 1.)[/i]
+When Ashenreach Hellhound enters, discard your hand, then create three Clue tokens. [i](They're artifacts with “{2}, Sacrifice this token: Draw a card.”)[/i]
+
+Not Getting Any Better
+
+This Empty Love
+
+What Have You Done to Me?
+
+Ludolf's Runner
+
+The Night Does Not Belong to God
+
+Reclaim the Vessel
+
+Dreams of Conquering
+
+Solath, the Hollow
+
+Golden Lodestone
+
+Telomend Archive
+
+New Divide
+
+Patient Mariner
+
+Embedded Surveyor
+
+Insatiable Pioneer
+
+Overgrown Farmland
+
+Deserted Beach
+
+Rockfall Valley
+
+Shattered Sanctum
+
+Shipwreck Marsh
+
+Stormcarved Coast
+
+Sundown Pass
+
+Fracture Point
+
+Deathcap Glade
+
+Haunted Ridge
+
+Dreamroot Cascade
+
+Dawnmere Crossing
+
+Garden of Stories
+
+Ash Barrens
+
+Grief Engine
+
+Crystalline Custodian
+
+Cherished Keepsake
+
+The Listening Chair
+type: Enchantment => Legendary Enchantment
+
+Die Tonight, Live Forever
+
+Heartfire Blademaster
+
+Contractor of the Weave
+
+Just For Now
+
+Heavenshold Martyr
+
+Contracted Strike
+
+Open Warfare
+
+Scholar of the Old Ways
+
+Ascensionism
+
+Path to Eternity
+
+From Evergreen Gardens
+
+Gracious Future
+
+Crumbling Legionnaire
+
+This Stage is a Prison
+
+The Pattern's Gardener
+
+Rider of Blooms
+
+Rider of Gales
+
+Rider of Dawn
+
+Arcadian Cavalry
+
+Rider of Dusk
+
+Locked and Caged
+
+Intercept the Arrow of Time
+
+Beauty in the Breakdown
+
+Sulfur on Breath
+
+Start with a Song
+
+Blessing of Respite
+
+Thirst for Understanding
+
+Feel Nothing as Well
+
+Lacerate
+
+Ravager of the Tangle
+
+Amulet of Dreams
+
+Rider of Passion
+
+Ludolf, Out of Touch
+
+Elissia, Heart in a Headlock
+
+Evergreen Apex
+
+Galveth Lancer
+
+Galveth Runner
+
+Seeking Skulker
+
+Galveth Marauder
+
+Shaper of the Pattern
+
+Constant Warden
+
+Corveith Operative
+
+Unbound Stalker
+
+Heavensent Sentinel
+
+Past Lives Sage
+
+Ignited Mage
+
+Goldenmarch Tender
+
+Thornweb Trapper
+
+Telomend Knight
+
+Graneth Dragoon
+
+Evergreen Hierarch
+
+Lifeline Devotee
+
+Lifeline Warden
+
+Arcadian Arbiter
+
+Corveith Reaver
+
+Blazing Hussar
+
+Hollowed Host
+
+Scarlet Avenger
+
+Dawnmere Haunt
+
+Harmonic Tender
+
+Telomend Infiltrator
+rules_text: Ward {2}
+Whenever one or more creatures you control deals combat damage to a player, it becomes prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i] => Ward {2}
+Whenever one or more creatures you control deals combat damage to a player, this creature becomes prepared. [i](While it's prepared, you may cast a copy of its spell. Doing so unprepares it.)[/i]
+
+Monitoring Orator
+
+Fabricated Ballad
+
+Elwyn of Scale and Leaf
+
+Veyran, Devoted of Nimrea
+
+Shivery Cocoon
+
+Cryptic Prospector
+
+Cindermark, Heart of Fire
+
+Tidal Tender
+
+Arcadian Dealer
+
+False Sovereign
+
+Archfiend of the Weave
+
+Seeker of Nothing
+type: Creature — Zombie Wizard => Creature — Skeleton Wizard
+
+Relentless Arcanist
+
+Vraxxis, Between Worlds
+
+Igrath of the Weave
+
+Ilyan of the Pattern
+
+Helenne, Keeper of Telomend
+
+Drevos of the Dream
+
+The Dreamer's Nightmare
+
+Solath, Vessel Adrift
+
+Aldegar, Unmoored
+
+Nimrea, Sovereign of Arcadia
+
+Canvas of Sound
+
+Treasure
+
+Everywhere
+
+Cleric
+
+Scout
+
+Wolf
+
+Demon
+
+Wraith
+
+Soldier
+
+Zombie
+
+Ogre
+
+Zombie Knight
+
+Clue
+
+Spirit
+
+Spirit
+
+
+VERSION 9 CHANGELOG
 ====================
 
 Conqueror of Dreams added.

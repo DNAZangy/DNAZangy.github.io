@@ -1,4 +1,718 @@
-﻿VERSION 5 CHANGELOG
+﻿VERSION 6 CHANGELOG
+====================
+
+
+
+Serenity's Guide
+
+Rauchim, Skyfire Celebrant
+
+Left Behind
+
+Brunhild, Unraveled
+
+Quaint Harvest
+
+Veiled Foreboding
+
+Fassahd Hunting Party
+
+Deliverance of Dawn
+
+Innocence Denied
+
+Keep Moving
+
+Rousing Sentinel
+
+Blade of the Setting Sun
+
+Together As One
+
+Dietrich's Regret
+
+Waning Moon Adept
+
+Indifferent Landsknecht
+
+Disinherited Scion
+
+Gregarious Buboh
+
+Part Missing a Whole
+
+Authority of Dawn
+
+Escapade Collector
+
+Memory Bearers
+
+Soaring Paragon
+
+Zyklinder Herbalist
+
+Fassahd Gustwright
+
+Student of Syncopation
+
+Mite Errant
+
+Jaegrin Outrider
+
+Misfortune's Steed
+
+Restless Nights
+
+Spell Pierce
+
+Transpose
+
+Belligerent Muckamuck
+
+Season's End Festivalist
+
+Fond Memories
+
+Make Trouble
+
+Wanderer's Font
+
+Courier of the Tribes
+
+Irresistible Drums
+
+Parallel Possibility
+
+Season's End Celebrant
+
+Longing's Maw
+
+Unforeseen Illuminator
+
+Swift Repetition
+
+Proclaim the End
+
+Echoes Condemned
+
+Carved Histories
+
+Dweller in Shadow
+
+Fall Apart
+
+Shambling Canker
+
+Reason to Beware
+
+Needling Lancer
+
+Better to Forget
+
+Creeping Inadequacy
+
+Custodian of Corpses
+
+Feeder of Lost Thoughts
+
+Echo of Agony
+
+False Flag
+
+Rhythm of War
+
+Doleful Poleman
+
+Diviner of False Omens
+
+Tiller of Memories
+
+Mender of Mortal Error
+
+Rot Begets Regrowth
+
+Wandering Doubt
+
+Lumbering Nomad
+
+Wandering Worry
+
+Roused Elder
+
+Dynamic Entry
+
+Rip and Tear
+
+Crestfallen Roseblade
+
+Reconnaissance Agent
+
+Flashfire Herald
+cost: {5}{R}{R}{R} => {4}{R}{R}
+rules_text: Deception—{5}{R}{R}. This costs {1} less to activate for each attacking creature you control.
+Flying, haste
+When Flashfire Herald enters, another target creature you control gains double strike until end of turn. => Deception—{4}{R}{R}. This costs {1} less to activate for each attacking creature you control. [i]({4}{R}{R}, Return an unblocked attacker you control to hand. Put this card onto the battlefield from your hand tapped and attacking. This costs {1} less to activate for each attacking creature you control.)[/i]
+Flying, haste
+When Flashfire Herald enters, another target creature you control gains double strike until end of turn.
+
+Purgative Rage
+
+Foraged Arms
+
+Scatterbrained Scamp
+
+Boundary Seer
+
+Opulent Settler
+
+Wandering Alarm
+
+Lorn Executioner
+
+From Blood, Blades
+
+Calamitous Whispers
+
+Light at Season's End
+
+Quell
+
+Myth Given Voice
+
+Deepwoods Sentinel
+
+Custodian of Cycles
+
+Cartographer of History
+
+Timber Pummeler
+
+Student of the Oldest Oak
+
+Fassahd Lookout
+
+Never Back Down
+
+Strike from Afar
+
+A New Direction
+
+Zwiewald Crusher
+
+Censor of the Veiled
+
+Curator of Copses
+
+Rambunctious Mount
+
+Magniloquent Soulcaller
+
+Marker of Odd Maps
+
+Stewards of the Fassahd
+
+Parsimonious Scamp
+
+Twin Mystagogues
+
+Buboh Shaman
+
+Corpseborn Verdant
+
+Devoted of Zwiewald
+
+Untamed Capacity of Growth
+
+Hostile Watch
+
+Harken the Past
+
+Revenge of the Zwiewald
+
+Crowned Croaker
+
+Lessons Learned and Trials Won
+
+Invigorating Discovery
+
+Kriemhild, Unbidden End
+
+Galvanized Ink
+
+Odd-Eyed Animist
+
+Erkinder Explorer
+
+Behold Ruhigwelt
+
+Witness to Many Ends
+
+Fatesplicer
+
+Boasting Rootwalla
+
+Fool's Errand
+
+Breitmeer Delver
+
+Cryptic Pioneer
+
+Far-Flung Voyager
+
+Steward of New Horizons
+
+Flowing Blade
+
+Skull of Titan's Past
+
+Apotropaic Maw
+
+Assimilated Explorer
+
+Longshot Resident
+
+Monument to the Fallen Man
+
+Unleash Enmity
+
+Hall of Echoes
+
+Breaker of Stagnancy
+
+Cloying Expectations
+
+Horns of Drained Ichor
+
+Apis Rider
+
+Brightblade Initiator
+
+Ute's Honor Guard
+
+The Call of the Zwiewald
+
+Nasaj, the Observer Between
+
+Anina, Breath of the Winds
+
+Kriemhild's First Mask
+
+Barren Desolation
+
+Floodwater Depths
+
+Grim Bastion
+
+Magmatic Torrent
+
+Mysterious Cataract
+
+Ocean Monastery
+
+Scenic Caldera
+
+Scenic Coast
+
+Scenic Copse
+
+Scenic Hollow
+
+Scenic Meadow
+
+Shardstone Rift
+
+Sunlit Highland
+
+Timber Range
+
+Wayfarer's Shrine
+
+Crossroads of Amnesty
+
+Crossroads of Artistry
+
+Crossroads of Bravery
+
+Crossroads of Charity
+
+Crossroads of Efficiency
+
+Crossroads of Finality
+
+Crossroads of History
+
+Crossroads of Serenity
+
+Crossroads of Tenacity
+
+Crossroads of Unity
+
+Demolition Field
+
+Fassahd Outpost
+
+Forgotten Monoliths
+
+Grabeih Outpost
+
+Jaegrin Outpost
+
+Testament to Memory
+
+Valley of the Lost
+
+Warkrei Outpost
+
+Zyklinder Outpost
+
+Ash Barrens
+
+Stoop
+
+Courier Sergeant
+
+Thorough Preparations
+
+Vanguard Naturalist
+
+Faithful Harrier
+
+Patriotic Landsknecht
+
+Luminous Rearguard
+
+Mellifluous Hussar
+
+Dancer on the Wind
+
+Listlessness
+
+Erkinder Analyst
+
+Aural Gardener
+
+Consult
+
+Consider
+
+Pelagic Inquiry
+
+Dead Weight
+
+Conspiracy of Ravens
+
+Drown Hope
+
+Gallant of Singing Steel
+
+Hardened Heart
+
+New Places, Old Faces
+
+Keeper of Those Lost
+
+Roaming Anguish
+
+Fledgling Cultivator
+
+Let Go
+
+Rally the Dragoons
+
+Wrap Up
+
+Vitrified Memory
+
+Monarch-Clad Fae
+
+Merry Marauder
+
+Warkrei Quartermaster
+
+Protean Bloom
+
+Soldier of Misfortune
+
+Edge of Autumn
+
+Yellowcap Centurion
+
+Jolly Scopuinter
+
+Deprecate
+
+Deadly Recluse
+
+Amber Hills
+
+Tentative Peace
+
+Shrine to the First Dawn
+
+Newborn Grausamkeit
+
+Inexorable Rot
+
+Totem of the Forgotten
+
+Path of the Unremembered
+
+Dammern, Season of Song
+
+Motte, Season of Origins
+
+Jaegrin Woodweaver
+
+Erkinder Cataloger
+
+Dwell on Despair
+
+Subvert Weakness
+
+Out-of-Body Experience
+
+Coerced Contemplation
+
+Beaten but Not Broken
+
+Great Lunadoptera
+
+Make Peace
+
+Overflowing Imagination
+
+Culinary Experimentalists
+
+Swap Stories
+
+Gullet of Want
+
+Prune
+
+Be Reborn
+
+Alone Together
+
+Deathcap Overseer
+
+Abandon the Calling
+
+Those of Distant Familiarity
+
+Delighted Madcap
+
+Unseam
+
+Now or Never
+
+Reignition Screamer
+
+Warkrei Bladedancer
+
+Mark of Conquest
+
+Mend the Scenery
+
+Principality of Dawn
+
+Virtue of Dawn
+
+Lord Commander Ute IX
+
+Play the Part
+
+Reaping Whirlwind
+
+Rationalize
+
+Eike, Bound to the Inferno
+
+Boots of the Ground
+
+Return to Placidity
+
+Adorned Orator
+
+Path of Echoes
+
+From Hope to Action
+
+Secret Histories
+
+Dietrich, Fassahd Seer
+
+The Wolf and the Lamb
+
+Ruhe, Season of Silence
+
+Ziel, Season of Endings
+
+Magali, At Home Anywhere
+
+Kriemhild of Many Masks
+
+Brightblade Finisher
+
+Ludolf, Wartorn
+
+Elissia, Adrift
+
+Kriemhild of One Truth
+
+Goblin
+
+Weapon
+
+ElementalGreen
+
+ElementalBlue
+
+Warrior
+
+Avatar
+
+Wolf Spirit
+
+Treasure
+
+Spirit
+
+A Dream of Stillness
+rules_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Stillness enters, if you cast it, each creature gets -3/-3 until end of turn.
+{1}{B}: Shut Out
+Each player discards two cards.
+{1}{B}: Open Up
+An opponent may have you draw a card. If they don't, each player sacrifices a non-Dream nonland permanent. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Stillness enters, if you cast it, each creature gets -3/-3 until end of turn.
+{1}{B}: Shut Out
+Each player discards two cards.
+{1}{B}: Open Up
+An opponent may have you draw a card. If they don't, each player sacrifices a non-Dream nonland permanent.
+
+special_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Stillness enters, if you cast it, each creature gets -3/-3 until end of turn.
+{1}{B}: Shut Out
+Each player discards two cards.
+{1}{B}: Open Up
+An opponent may have you draw a card. If they don't, each player sacrifices a non-Dream nonland permanent. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Stillness enters, if you cast it, each creature gets -3/-3 until end of turn.
+{1}{B}: Shut Out
+Each player discards two cards.
+{1}{B}: Open Up
+An opponent may have you draw a card. If they don't, each player sacrifices a non-Dream nonland permanent.
+
+
+A Dream of Horizons
+rules_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+Flash
+When A Dream of Horizons enters, you may exile target creature you control for as long as you control A Dream of Horizons.
+{W}: Aimless
+You gain 4 life and draw a card.
+{W}: Resolute
+Until end of turn, each creature you control enters with an additional +1/+1 counter on it. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+Flash
+When A Dream of Horizons enters, you may exile target creature you control for as long as you control A Dream of Horizons.
+{W}: Aimless
+You gain 4 life and draw a card.
+{W}: Resolute
+Until end of turn, each creature you control enters with an additional +1/+1 counter on it.
+
+special_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+Flash
+When A Dream of Horizons enters, you may exile target creature you control for as long as you control A Dream of Horizons.
+{W}: Aimless
+You gain 4 life and draw a card.
+{W}: Resolute
+Until end of turn, each creature you control enters with an additional +1/+1 counter on it. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+Flash
+When A Dream of Horizons enters, you may exile target creature you control for as long as you control A Dream of Horizons.
+{W}: Aimless
+You gain 4 life and draw a card.
+{W}: Resolute
+Until end of turn, each creature you control enters with an additional +1/+1 counter on it.
+
+
+A Dream of Reunion
+rules_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When this Dream enters, create two 2/1 white Warrior creature tokens with “This creature can't block.”
+{R}: Old Ways
+You may discard up to two cards. If you do, draw that many cards.
+{2}{R}: New Path
+An opponent may have this Dream deal 4 damage to them. If they don't, exile a red card you own from outside the game. Until end of your next turn, you may play that card. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When this Dream enters, create two 2/1 white Warrior creature tokens with “This creature can't block.”
+{R}: Old Ways
+You may discard up to two cards. If you do, draw that many cards.
+{2}{R}: New Path
+An opponent may have this Dream deal 4 damage to them. If they don't, exile a red card you own from outside the game. Until end of your next turn, you may play that card.
+
+special_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When this Dream enters, create two 2/1 white Warrior creature tokens with “This creature can't block.”
+{R}: Old Ways
+You may discard up to two cards. If you do, draw that many cards.
+{2}{R}: New Path
+An opponent may have this Dream deal 4 damage to them. If they don't, exile a red card you own from outside the game. Until end of your next turn, you may play that card. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When this Dream enters, create two 2/1 white Warrior creature tokens with “This creature can't block.”
+{R}: Old Ways
+You may discard up to two cards. If you do, draw that many cards.
+{2}{R}: New Path
+An opponent may have this Dream deal 4 damage to them. If they don't, exile a red card you own from outside the game. Until end of your next turn, you may play that card.
+
+
+A Dream of Yesterdays
+rules_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Yesterdays enters, mill three cards. Return a non-Dream permanent card in your graveyard to your hand.
+{1}{G}: Let Go
+Exile up to three target cards from graveyards. You gain 1 life for each card exiled this way.
+{1}{G}: Move On
+Search your library for a land card, put it onto the battlefield, then shuffle. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Yesterdays enters, mill three cards. Return a non-Dream permanent card in your graveyard to your hand.
+{1}{G}: Let Go
+Exile up to three target cards from graveyards. You gain 1 life for each card exiled this way.
+{1}{G}: Move On
+Search your library for a land card, put it onto the battlefield, then shuffle.
+
+special_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Yesterdays enters, mill three cards. Return a non-Dream permanent card in your graveyard to your hand.
+{1}{G}: Let Go
+Exile up to three target cards from graveyards. You gain 1 life for each card exiled this way.
+{1}{G}: Move On
+Search your library for a land card, put it onto the battlefield, then shuffle. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Yesterdays enters, mill three cards. Return a non-Dream permanent card in your graveyard to your hand.
+{1}{G}: Let Go
+Exile up to three target cards from graveyards. You gain 1 life for each card exiled this way.
+{1}{G}: Move On
+Search your library for a land card, put it onto the battlefield, then shuffle.
+
+
+A Dream of Mirrors
+rules_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Mirrors enters, you may draw two cards. If you do, discard two cards.
+{1}{U}: Lost
+Exile up to one target instant or sorcery card from your graveyard. Copy it. You may cast the copy. [i](You still pay costs.)[/i]
+{U}: Found
+Any number of target players shuffles their graveyard into their library. Draw a card. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Mirrors enters, you may draw two cards. If you do, discard two cards.
+{1}{U}: Lost
+Exile up to one target instant or sorcery card from your graveyard. Copy it. You may cast the copy. [i](You still pay costs.)[/i]
+{U}: Found
+Any number of target players shuffles their graveyard into their library. Draw a card.
+
+special_text: [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Mirrors enters, you may draw two cards. If you do, discard two cards.
+{1}{U}: Lost
+Exile up to one target instant or sorcery card from your graveyard. Copy it. You may cast the copy. [i](You still pay costs.)[/i]
+{U}: Found
+Any number of target players shuffles their graveyard into their library. Draw a card. => [i](Once during each of your turns, you may activate the next ability in order. When you're done dreaming, sacrifice this.)[/i]
+When A Dream of Mirrors enters, you may draw two cards. If you do, discard two cards.
+{1}{U}: Lost
+Exile up to one target instant or sorcery card from your graveyard. Copy it. You may cast the copy. [i](You still pay costs.)[/i]
+{U}: Found
+Any number of target players shuffles their graveyard into their library. Draw a card.
+
+
+
+VERSION 5 CHANGELOG
 ====================
 
 

@@ -5,7 +5,7 @@
 			<name>HYD</name>
 			<longname>Hudrain: Unyielding</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-01</releasedate>
+			<releasedate>2026-12-24</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -542,7 +542,7 @@ Target creature you control gets +2/+0 and gains indestructible until end of tur
 			<name>Recall the Fallen</name>
 			<text>Return target creature card with mana value [b][3][/b] or less from your graveyard to the battlefield.
 Impose {X}{X}{B} (You may cast this card from your graveyard for its impose cost, replacing all the numbers in brackets with X. Then exile it.)</text>
-			<set rarity="common" picurl="https://DNAZangy.github.io/sets/HYD-files/img/30.png" num="114">HYD</set>
+			<set rarity="common" picurl="https://DNAZangy.github.io/sets/HYD-files/img/30.png" num="115">HYD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -3938,10 +3938,10 @@ Enchanted permanent is a 5/5 colorless artifact creature in addition to its othe
 			<tablerow>1</tablerow>
 		</card>
 		<card>
-			<name>Reveaing Amalgam</name>
+			<name>Reaving Amalgam</name>
 			<text>Exaptation (Whenever another creature you control enters or dies, if that creature&apos;s power is greater than this creature&apos;s, put a +1/+1 counter on this creature.)
 Sacrifice another creature: This creature gains your choice of menace, deathtouch, lifelink, or haste until end of turn.</text>
-			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/HYD-files/img/222.png" num="115">HYD</set>
+			<set rarity="rare" picurl="https://DNAZangy.github.io/sets/HYD-files/img/222.png" num="114">HYD</set>
 			<prop>
 				<layout>normal</layout>
 				<side>front</side>
@@ -5023,7 +5023,7 @@ When Elissia enters, you may activate her loyalty abilities X times.
 		<card>
 			<name>Knight of the Old Oath // Infernal Recall</name>
 			<text>Ward—Discard two cards.
-Whenever this creature enters or attacks, this creature becomes prepared unless target nonland permanent&apos;s controller sacrifices it and pays 3 life. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
+Whenever this creature enters or attacks, it becomes prepared unless target nonland permanent&apos;s controller sacrifices it and pays 3 life. (While it&apos;s prepared, you may cast a copy of its spell. Doing so unprepares it.)
 
 ---
 
