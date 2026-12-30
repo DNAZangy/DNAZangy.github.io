@@ -5,7 +5,7 @@
 			<name>TBC</name>
 			<longname>Nemyria: The Beautiful Collapse</longname>
 			<settype>Custom</settype>
-			<releasedate>2026-12-24</releasedate>
+			<releasedate>2026-12-30</releasedate>
 		</set>
 	</sets>
 	<cards>
@@ -497,8 +497,8 @@ Flashback {4}{GU}{GU} (You may cast this card from your graveyard for its flashb
 				<side>front</side>
 				<type>Sorcery</type>
 				<maintype>Sorcery</maintype>
-				<manacost>G/U</manacost>
-				<cmc>1</cmc>
+				<manacost>1G/U</manacost>
+				<cmc>2</cmc>
 				<colors>UG</colors>
 				<coloridentity>UG</coloridentity>
 			</prop>
